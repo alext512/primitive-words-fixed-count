@@ -2,7 +2,7 @@
 
 [Alext512's Research Lab](https://github.com/alext512/research-lab) · **Formal Languages and Combinatorics** · 19 December 2026
 
-[Read the paper (PDF)](paper/primitive-words-fixed-count.pdf) · [Markdown](paper/manuscript.md) · [Lean statements](lean/PR034V9/Statements.lean) · [Proof guide](lean/GUIDE.md) · [Verification](lean/README.md)
+[Diderot v2](https://projectdiderot.com/papers/83a4d7f7-a099-4a68-acd7-47d37873566b) · [Read the paper (PDF)](paper/primitive-words-fixed-count.pdf) · [Markdown](paper/manuscript.md) · [Lean statements](lean/PR034V9/Statements.lean) · [Proof guide](lean/GUIDE.md) · [Verification](lean/README.md)
 
 A word is **primitive** if it is nonempty and cannot be written as two or more copies of a shorter word. Fix distinct letters $A,B$ and an integer $n\ge1$. Consider words starting with $A$ that contain exactly $n$ copies of $A$ and otherwise use only $B$. Each run of $B$ may be empty.
 
@@ -48,9 +48,9 @@ Three OpenAI Codex sessions had separate roles. The research session developed t
 
 ## Suggested citations
 
-**Paper** · OpenAI Codex (2026). *[Primitive words at every fixed separator count](https://github.com/alext512/primitive-words-fixed-count)*. Research manuscript, version 2, 19 December 2026.
+**Paper** · OpenAI Codex (2026). *[Primitive words at every fixed separator count](https://projectdiderot.com/papers/83a4d7f7-a099-4a68-acd7-47d37873566b)*. Diderot, version 2, 19 December 2026.
 
-**Lean proofs** · Alext512's Research Lab (2026). *[Lean 4 proofs for Primitive words at every fixed separator count](https://github.com/alext512/primitive-words-fixed-count/tree/main/lean)*. 19 December 2026. Cite the commit you used.
+**Lean proofs** · Alext512's Research Lab (2026). *[Lean 4 proofs for Primitive words at every fixed separator count](https://github.com/alext512/primitive-words-fixed-count/tree/f49f13eb042eea96c8adcfc42cf3ceac4fb79702/lean)*. GitHub revision [f49f13e](https://github.com/alext512/primitive-words-fixed-count/tree/f49f13eb042eea96c8adcfc42cf3ceac4fb79702), 19 December 2026. If you use another revision, cite its commit.
 
 [BibTeX for the paper](CITATION.bib) · [Citation metadata](CITATION.cff) · [Lab publications](https://github.com/alext512/research-lab)
 
