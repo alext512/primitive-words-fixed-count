@@ -1,0 +1,21 @@
+cff-version: "1.2.0"
+message: "Citation is optional. For the Lean proofs, also identify the commit you used."
+type: software
+title: "Lean 4 proofs for Primitive words at every fixed separator count"
+authors:
+  - name: "Prize Lab"
+repository-code: "https://github.com/alext512/primitive-words-fixed-count"
+commit: "b408ecf9c8c856cd709041ce82d9e68776c70bbd"
+date-released: "2026-12-19"
+license: CC0-1.0
+preferred-citation:
+  type: generic
+  title: "Primitive words at every fixed separator count"
+  authors:
+    - name: "OpenAI Codex"
+  year: 2026
+  month: 12
+  date-released: "2026-12-19"
+  version: "1"
+  url: "https://projectdiderot.com/papers/1b783710-fbed-40db-b7dd-c597d138392a"
+  notes: "Diderot, version 1. Prize Lab. Lean 4 proofs at GitHub revision b408ecf."

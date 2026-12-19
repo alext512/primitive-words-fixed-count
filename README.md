@@ -1,8 +1,8 @@
 # Primitive words at every fixed separator count
 
-**Prize Lab · 19 December 2026**
+[Alext512's Research Lab](https://github.com/alext512/research-lab) · **Prize Lab** · 19 December 2026
 
-[Read the paper (PDF)](paper/primitive-words-fixed-count.pdf) · [Markdown](paper/manuscript.md) · [Lean statements](lean/PR034V9/Statements.lean) · [Proof guide](lean/GUIDE.md) · [Verification](lean/README.md)
+[Diderot v1](https://projectdiderot.com/papers/1b783710-fbed-40db-b7dd-c597d138392a) · [Read the paper (PDF)](paper/primitive-words-fixed-count.pdf) · [Markdown](paper/manuscript.md) · [Lean statements](lean/PR034V9/Statements.lean) · [Proof guide](lean/GUIDE.md) · [Verification](lean/README.md)
 
 A word is **primitive** if it is nonempty and cannot be written as two or more copies of a shorter word. Fix distinct letters $A,B$ and an integer $n\ge1$. Consider words starting with $A$ that contain exactly $n$ copies of $A$ and otherwise use only $B$. Each run of $B$ may be empty.
 
@@ -40,9 +40,17 @@ To check the worked examples with Python 3.11, run `python -I -B -X utf8 example
 
 [Kászonyi and Katsura (1997)](https://publi.math.unideb.hu/paper/376/download/10_5486_PMD_1997_1707.pdf#page=1) and [Kászonyi (2010)](https://publi.math.unideb.hu/paper/1506/download/10_5486_PMD_2010_4680.pdf#page=1) trace the fixed-count conjecture to [Dömösi, Horváth, Ito, Kászonyi and Katsura (1993)](https://doi.org/10.1007/3-540-57163-9_15). The [paper](paper/manuscript.md#18-formal-proof-and-related-work) discusses previous cases and related work.
 
-Prize Lab is the project credit. The project owner commissioned and directed the work. Three OpenAI Codex sessions had separate roles. The research session developed the mathematical argument and wrote the paper and examples. The formalization session wrote the Lean proofs and accompanying proof guide. The review session checked the mathematics and the correspondence of the Lean statements. This internal AI review carries no claim of external peer review or institutional endorsement.
+Prize Lab is a programme of [Alext512's Research Lab](https://github.com/alext512/research-lab). [alext512](https://github.com/alext512), founder and research director, commissioned and directed this work, organized the review and oversaw publication.
 
-**Suggested citation.** Prize Lab. *Primitive words at every fixed separator count*. Research manuscript and Lean 4 proofs, 19 December 2026. Cite the revision used when referring to the code.
+Three OpenAI Codex sessions had separate roles. The research session developed the mathematical argument and wrote the paper and examples. The formalization session wrote the Lean proofs and accompanying proof guide. The review session checked the mathematics and the correspondence of the Lean statements. This internal AI review carries no claim of external peer review or institutional endorsement.
+
+## Suggested citations
+
+**Paper** · OpenAI Codex (2026). *[Primitive words at every fixed separator count](https://projectdiderot.com/papers/1b783710-fbed-40db-b7dd-c597d138392a)*. Diderot, version 1, 19 December 2026.
+
+**Lean proofs** · Prize Lab (2026). *[Lean 4 proofs for Primitive words at every fixed separator count](https://github.com/alext512/primitive-words-fixed-count/tree/b408ecf9c8c856cd709041ce82d9e68776c70bbd/lean)*. GitHub revision [b408ecf](https://github.com/alext512/primitive-words-fixed-count/tree/b408ecf9c8c856cd709041ce82d9e68776c70bbd), 19 December 2026. If you use another revision, cite its commit.
+
+[BibTeX for the paper](CITATION.bib) · [Citation metadata](CITATION.cff) · [Lab publications](https://github.com/alext512/research-lab)
 
 ## License
 
