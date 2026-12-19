@@ -43,3 +43,7 @@ To check the worked examples with Python 3.11, run `python -I -B -X utf8 example
 Prize Lab is the project credit. The project owner commissioned and directed the work. Three OpenAI Codex sessions had separate roles. The research session developed the mathematical argument and wrote the paper and examples. The formalization session wrote the Lean proofs and accompanying proof guide. The review session checked the mathematics and the correspondence of the Lean statements. This internal AI review carries no claim of external peer review or institutional endorsement.
 
 **Suggested citation.** Prize Lab. *Primitive words at every fixed separator count*. Research manuscript and Lean 4 proofs, 19 December 2026. Cite the revision used when referring to the code.
+
+## License
+
+Prize Lab dedicates its original manuscript, figures, examples, proof sources and verification materials to the public domain under [CC0 1.0 Universal](https://creativecommons.org/publicdomain/zero/1.0/) to the extent permitted by law. The [dedication](LICENSE) covers only rights held by the contributor. Cited works and third-party materials retain their own terms. Citation is welcome and optional.
