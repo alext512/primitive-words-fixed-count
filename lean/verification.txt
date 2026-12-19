@@ -1,0 +1,1207 @@
+100 hashes match. Scanned 95 proof and audit files.
++ lean --version
+Lean (version 4.24.0, x86_64-w64-windows-gnu, commit 797c613eb9b6d4ec95db23e3e00af9ac6657f24b, Release)
++ lake --version
+Lake version 5.0.0-src+797c613 (Lean version 4.24.0)
++ lean --githash
+797c613eb9b6d4ec95db23e3e00af9ac6657f24b
++ lake --wfail --no-cache --rehash build
+✔ [2/96] Built PR034V9.Period (29s)
+✔ [3/96] Built PR034V9.Enumeration (29s)
+✔ [4/96] Built PR034V9.Grid (2.5s)
+✔ [5/96] Built PR034V9.Prime (2.6s)
+✔ [6/96] Built PR034V9.Finite (2.1s)
+✔ [7/96] Built PR034V9.Window (2.4s)
+✔ [8/96] Built PR034V9.Grammar (2.1s)
+✔ [9/96] Built PR034V9.Sum (2.5s)
+✔ [10/96] Built PR034V9.Cuts (2.8s)
+✔ [11/96] Built PR034V9.Inline (2.0s)
+✔ [12/96] Built PR034V9.Pack (3.1s)
+✔ [13/96] Built PR034V9.Shuffle (2.0s)
+✔ [14/96] Built PR034V9.Box (2.8s)
+✔ [15/96] Built PR034V9.Basic (2.9s)
+✔ [16/96] Built PR034V9.Volume (3.2s)
+✔ [17/96] Built PR034V9.Seed (4.1s)
+✔ [18/96] Built PR034V9.Trace (2.6s)
+✔ [19/96] Built PR034V9.Digits (3.3s)
+✔ [20/96] Built PR034V9.Active (2.8s)
+✔ [21/96] Built PR034V9.SeedCheck (2.9s)
+✔ [22/96] Built PR034V9.Product (2.7s)
+✔ [23/96] Built PR034V9.Relabel (2.2s)
+✔ [24/96] Built PR034V9.Passage (2.8s)
+✔ [25/96] Built PR034V9.Seven (2.6s)
+✔ [26/96] Built PR034V9.Five (2.6s)
+✔ [27/96] Built PR034V9.Stamp (2.7s)
+✔ [28/96] Built PR034V9.Substitute (2.7s)
+✔ [29/96] Built PR034V9.Triples (11s)
+✔ [30/96] Built PR034V9.Isolation (3.0s)
+✔ [31/96] Built PR034V9.Balance (2.9s)
+✔ [32/96] Built PR034V9.Stretch (2.9s)
+✔ [33/96] Built PR034V9.Regular (2.7s)
+✔ [34/96] Built PR034V9.Productions (2.2s)
+✔ [35/96] Built PR034V9.RotateG (2.3s)
+✔ [36/96] Built PR034V9.Inverse (2.1s)
+✔ [37/96] Built PR034V9.Orient (1.9s)
+✔ [38/96] Built PR034V9.Grow (2.2s)
+✔ [39/96] Built PR034V9.Leftmost (2.4s)
+✔ [40/96] Built PR034V9.OddFive (12s)
+✔ [41/96] Built PR034V9.Weight (2.1s)
+✔ [42/96] Built PR034V9.Size (2.0s)
+✔ [43/96] Built PR034V9.Discard (2.1s)
+✔ [44/96] Built PR034V9.CRT (2.4s)
+✔ [45/96] Built PR034V9.Choose (2.4s)
+✔ [46/96] Built PR034V9.Detection (2.2s)
+✔ [47/96] Built PR034V9.Data (2.3s)
+✔ [48/96] Built PR034V9.Stride (2.2s)
+✔ [49/96] Built PR034V9.Partition (2.4s)
+✔ [50/96] Built PR034V9.Bound (2.5s)
+✔ [51/96] Built PR034V9.Offsets (2.4s)
+✔ [52/96] Built PR034V9.CyclicChoice (2.2s)
+✔ [53/96] Built PR034V9.Marks (2.4s)
+✔ [54/96] Built PR034V9.Mixed (1.9s)
+✔ [55/96] Built PR034V9.Rule (1.0s)
+✔ [56/96] Built PR034V9.Prepare (2.1s)
+✔ [57/96] Built PR034V9.Cover (2.2s)
+✔ [58/96] Built PR034V9.Output (2.2s)
+✔ [59/96] Built PR034V9.Largest (1.9s)
+✔ [60/96] Built PR034V9.Transfer (1.7s)
+✔ [61/96] Built PR034V9.Lift (1.8s)
+✔ [62/96] Built PR034V9.Prune (1.8s)
+✔ [63/96] Built PR034V9.Fit (1.0s)
+✔ [64/96] Built PR034V9.Stage (2.2s)
+✔ [65/96] Built PR034V9.Route (3.4s)
+✔ [66/96] Built PR034V9.Retain (2.6s)
+✔ [67/96] Built PR034V9.Branch (2.0s)
+✔ [68/96] Built PR034V9.Code (3.7s)
+✔ [69/96] Built PR034V9.Certificate (2.2s)
+✔ [70/96] Built PR034V9.Laws (2.0s)
+✔ [71/96] Built PR034V9.Segment (2.3s)
+✔ [72/96] Built PR034V9.Regroup (2.3s)
+✔ [73/96] Built PR034V9.Expand (2.1s)
+✔ [74/96] Built PR034V9.Slot (2.2s)
+✔ [75/96] Built PR034V9.Samples (2.2s)
+✔ [76/96] Built PR034V9.Level (2.2s)
+✔ [77/96] Built PR034V9.Runs (2.2s)
+✔ [78/96] Built PR034V9.Format (2.3s)
+✔ [79/96] Built PR034V9.Raw (2.5s)
+✔ [80/96] Built PR034V9.Merge (2.7s)
+✔ [81/96] Built PR034V9.Scale (2.2s)
+✔ [82/96] Built PR034V9.RunPeriods (2.3s)
+✔ [83/96] Built PR034V9.Pull (2.7s)
+✔ [84/96] Built PR034V9.Spin (2.9s)
+✔ [85/96] Built PR034V9.Signals (2.5s)
+✔ [86/96] Built PR034V9.Records (2.5s)
+✔ [87/96] Built PR034V9.Assemble (2.4s)
+✔ [88/96] Built PR034V9.Implement (1.0s)
+✔ [89/96] Built PR034V9.Frame (2.6s)
+✔ [90/96] Built PR034V9.Render (2.2s)
+✔ [91/96] Built PR034V9.Unary (2.4s)
+✔ [92/96] Built PR034V9.SignedLists (1.9s)
+✔ [93/96] Built PR034V9.Fixed (1.9s)
+✔ [94/96] Built PR034V9.Statements (2.0s)
+✔ [95/96] Built PR034V9 (1.7s)
+Build completed successfully (96 jobs).
++ lake env lean --trust=0 -DwarningAsError=true -o .lake/build/lib/lean/Audit.olean Audit.lean
+@PR034V9.Primes.size_dvd : ∀ {ps qs : PR034V9.Labels}, PR034V9.Primes ps → ps ⊆ qs → PR034V9.size ps ∣ PR034V9.size qs
+'PR034V9.Primes.size_dvd' depends on axioms: [propext, Classical.choice, Quot.sound]
+@PR034V9.step_coprime : ∀ {p : Nat} {ps : PR034V9.Labels}, PR034V9.Primes ps → p ∈ ps → p.Coprime (PR034V9.step ps p)
+'PR034V9.step_coprime' depends on axioms: [propext, Classical.choice, Quot.sound]
+@PR034V9.step_scale : ∀ {p : Nat} {ps : PR034V9.Labels},
+  p ∈ ps → ∀ (h : Nat), PR034V9.size ps * h / p = PR034V9.step ps p * h
+'PR034V9.step_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+@PR034V9.total_box : ∀ {ps : PR034V9.Labels} {f : PR034V9.Table},
+  PR034V9.Primes ps → PR034V9.Uses ps f → PR034V9.total (PR034V9.size ps) (PR034V9.readBox f) = PR034V9.vol ps f
+'PR034V9.total_box' depends on axioms: [propext, Classical.choice, Quot.sound]
+@PR034V9.dot_box : ∀ {ps : PR034V9.Labels} {f g : PR034V9.Table},
+  PR034V9.Primes ps →
+    PR034V9.Uses ps f →
+      PR034V9.Uses ps g →
+        (PR034V9.total (PR034V9.size ps) fun i => PR034V9.readBox f i * PR034V9.readBox g i) = PR034V9.dot ps f g
+'PR034V9.dot_box' depends on axioms: [propext, Classical.choice, Quot.sound]
+PR034V9.tri_rows : PR034V9.Rows PR034V9.tri 3 2
+'PR034V9.tri_rows' depends on axioms: [propext, Quot.sound]
+PR034V9.tri_mix3 : PR034V9.Mix PR034V9.tri 3 3
+'PR034V9.tri_mix3' depends on axioms: [propext, Quot.sound]
+PR034V9.tri_mix5 : PR034V9.Mix PR034V9.tri 3 5
+'PR034V9.tri_mix5' depends on axioms: [propext, Quot.sound]
+PR034V9.tri_mix7 : PR034V9.Mix PR034V9.tri 3 7
+'PR034V9.tri_mix7' depends on axioms: [propext, Quot.sound]
+PR034V9.pent_rows : PR034V9.Rows PR034V9.pent 5 2
+'PR034V9.pent_rows' depends on axioms: [propext, Quot.sound]
+PR034V9.pent_mix2 : PR034V9.Mix PR034V9.pent 5 2
+'PR034V9.pent_mix2' depends on axioms: [propext, Quot.sound]
+PR034V9.pent_mix5 : PR034V9.Mix PR034V9.pent 5 5
+'PR034V9.pent_mix5' depends on axioms: [propext, Quot.sound]
+PR034V9.oddPent_rows : PR034V9.Rows PR034V9.oddPent 5 48
+'PR034V9.oddPent_rows' depends on axioms: [propext, Quot.sound]
+PR034V9.oddPent_mix3 : PR034V9.Mix PR034V9.oddPent 5 3
+'PR034V9.oddPent_mix3' depends on axioms: [propext, Quot.sound]
+PR034V9.oddPent_mix5 : PR034V9.Mix PR034V9.oddPent 5 5
+'PR034V9.oddPent_mix5' depends on axioms: [propext, Quot.sound]
+PR034V9.oddPent_mix7 : PR034V9.Mix PR034V9.oddPent 5 7
+'PR034V9.oddPent_mix7' depends on axioms: [propext, Quot.sound]
+PR034V9.seven_rows : PR034V9.Rows PR034V9.seven 7 4
+'PR034V9.seven_rows' depends on axioms: [propext, Quot.sound]
+PR034V9.seven_mix2 : PR034V9.Mix PR034V9.seven 7 2
+'PR034V9.seven_mix2' depends on axioms: [propext, Quot.sound]
+PR034V9.seven_mix3 : PR034V9.Mix PR034V9.seven 7 3
+'PR034V9.seven_mix3' depends on axioms: [propext, Quot.sound]
+PR034V9.seven_tail : ∀ (n : Nat), PR034V9.seven n 6 < 4
+'PR034V9.seven_tail' depends on axioms: [propext, Quot.sound]
+@PR034V9.Mix.stretch : ∀ {w : PR034V9.Seed} {s p : Nat},
+  PR034V9.Mix w (s + 1) p → ∀ (c : Nat), PR034V9.Mix (PR034V9.stretch s c w) (s + c) p
+'PR034V9.Mix.stretch' depends on axioms: [propext, Quot.sound]
+@PR034V9.Rows.stretch : ∀ {w : PR034V9.Seed} {s c : Nat} {K : Int},
+  PR034V9.Rows w (s + 1) K → (∀ (n : Nat), w n s < K) → 0 < c → PR034V9.Rows (PR034V9.stretch s c w) (s + c) (↑c * K)
+'PR034V9.Rows.stretch' depends on axioms: [propext, Quot.sound]
+@PR034V9.seed_indices : ∀ {w : PR034V9.Seed} {q : Nat} {ps : PR034V9.Labels},
+  PR034V9.Primes ps →
+    (∀ (r : Nat), r ∈ ps → PR034V9.Mix w q r) →
+      ∃ a,
+        PR034V9.Uses ps a ∧
+          ∀ (p : Nat),
+            p ∈ ps →
+              ∀ (x : PR034V9.Point) (n j : Nat), j < q → (PR034V9.total p fun i => w (n + a (PR034V9.put x p i)) j) = 0
+'PR034V9.seed_indices' depends on axioms: [propext, Classical.choice, Quot.sound]
+@PR034V9.Rows.lift : ∀ {w : PR034V9.Seed} {q : Nat} {K : Int} {ps : PR034V9.Labels},
+  PR034V9.Rows w q K →
+    PR034V9.Primes (q :: ps) →
+      (∀ (r : Nat), r ∈ ps → PR034V9.Mix w q r) → ∃ f, PR034V9.Weights (q :: ps) f ∧ PR034V9.Peak q K f
+'PR034V9.Rows.lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+@PR034V9.tensor_bound : ∀ {ps : PR034V9.Labels},
+  PR034V9.Primes ps → ∀ (x : PR034V9.Point), (PR034V9.tensor ps x).natAbs ≤ PR034V9.size ps
+'PR034V9.tensor_bound' depends on axioms: [propext, Quot.sound]
+@PR034V9.tensor_budget : ∀ {ps ss : PR034V9.Labels},
+  PR034V9.Primes ps →
+    PR034V9.Primes ss →
+      ss ⊆ ps →
+        ∀ (σ : PR034V9.MapAxes) (x : PR034V9.Point),
+          (PR034V9.relabel σ (PR034V9.tensor ss) x).natAbs ≤ PR034V9.budget ps
+'PR034V9.tensor_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+@PR034V9.lower_limit : ∀ {p : Nat} {f : PR034V9.Seq} {K : Int},
+  0 < K → PR034V9.total p f = 0 → (∀ (i : Nat), i < p → f i ≤ K) → ∀ (i : Nat), i < p → (f i).natAbs ≤ p * K.natAbs
+'PR034V9.lower_limit' depends on axioms: [propext, Quot.sound]
+@PR034V9.peak_budget : ∀ {ps ss : PR034V9.Labels} {q : Nat} {w : PR034V9.Table} {K : Int},
+  PR034V9.Primes ps →
+    PR034V9.Primes ss →
+      ss ⊆ ps →
+        q ∈ ss →
+          PR034V9.Weights ss w →
+            PR034V9.Peak q K w → 0 < K → K ≤ 48 + 4 * ↑q → ∀ (x : PR034V9.Point), (w x).natAbs ≤ PR034V9.budget ps
+'PR034V9.peak_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+@PR034V9.weight_head : ∀ {ps : PR034V9.Labels} {q l : Nat},
+  PR034V9.Primes (q :: ps) →
+    PR034V9.Prime l →
+      l < q → ¬l ∈ ps → ∃ K f, 0 < K ∧ K ≤ 48 + 4 * ↑q ∧ PR034V9.Weights (q :: ps) f ∧ PR034V9.Peak q K f
+'PR034V9.weight_head' depends on axioms: [propext, Classical.choice, Quot.sound]
+@PR034V9.weight_lemma : ∀ {ps : PR034V9.Labels} {q l : Nat},
+  PR034V9.Primes ps →
+    q ∈ ps →
+      PR034V9.Prime l → l < q → ¬l ∈ ps → ∃ K f, 0 < K ∧ K ≤ 48 + 4 * ↑q ∧ PR034V9.Weights ps f ∧ PR034V9.Peak q K f
+'PR034V9.weight_lemma' depends on axioms: [propext, Classical.choice, Quot.sound]
+@PR034V9.inactive_discard : ∀ {ps : PR034V9.Labels} {p q : Nat} {f : PR034V9.Table},
+  PR034V9.Uses ps f → 0 < p → PR034V9.Active q f → ¬PR034V9.Active p f → PR034V9.Active q (PR034V9.axis p f)
+'PR034V9.inactive_discard' depends on axioms: [propext, Classical.choice, Quot.sound]
+@PR034V9.choose_projection : ∀ {ps : PR034V9.Labels} {q : Nat} {f : PR034V9.Table},
+  PR034V9.Primes ps → PR034V9.Uses ps f → PR034V9.Active q f → ∃ ss g, PR034V9.Projection ps q f ss g
+'PR034V9.choose_projection' depends on axioms: [propext, Classical.choice, Quot.sound]
+@PR034V9.isolate : ∀ {p a b i j : Nat} {k : Nat → Nat},
+  a < p →
+    b < p →
+      a ≠ b →
+        k a = i →
+          k b = j →
+            ∀ (ps : PR034V9.Labels) (f g : PR034V9.Table) (σ : PR034V9.MapAxes),
+              PR034V9.dot (p :: ps) f (PR034V9.relabel (PR034V9.install σ p k) g) -
+                  PR034V9.dot (p :: ps) f (PR034V9.relabel (PR034V9.install σ p fun r => k (PR034V9.flipAt a b r)) g) =
+                PR034V9.dot ps (PR034V9.gap p a b f) (PR034V9.relabel σ (PR034V9.gap p i j g))
+'PR034V9.isolate' depends on axioms: [propext, Quot.sound]
+@PR034V9.Exposed.separate : ∀ {ps : PR034V9.Labels} {f g : PR034V9.Table},
+  PR034V9.Exposed ps f →
+    PR034V9.Exposed ps g →
+      PR034V9.Uses ps f → PR034V9.Uses ps g → ∃ σ, PR034V9.Permutes σ ∧ PR034V9.dot ps f (PR034V9.relabel σ g) ≠ 0
+'PR034V9.Exposed.separate' depends on axioms: [propext, Quot.sound]
+@PR034V9.orient : ∀ {ps : PR034V9.Labels} {p : Nat} {f g : PR034V9.Table} {σ : PR034V9.MapAxes},
+  PR034V9.Permutes σ →
+    PR034V9.Primes ps →
+      p ∈ ps →
+        PR034V9.Lines ps g →
+          PR034V9.dot ps f (PR034V9.relabel σ g) ≠ 0 →
+            ∃ τ, PR034V9.Permutes τ ∧ 0 < PR034V9.dot ps f (PR034V9.relabel τ g)
+'PR034V9.orient' depends on axioms: [propext, Classical.choice, Quot.sound]
+@PR034V9.permutation_lemma : ∀ {ps : PR034V9.Labels} {p : Nat} {f g : PR034V9.Table},
+  PR034V9.Exposed ps f →
+    PR034V9.Uses ps f →
+      PR034V9.Primes ps →
+        p ∈ ps →
+          PR034V9.Uses ps g →
+            PR034V9.Lines ps g →
+              PR034V9.Nonzero g → ∃ σ, PR034V9.Permutes σ ∧ 0 < PR034V9.dot ps f (PR034V9.relabel σ g)
+'PR034V9.permutation_lemma' depends on axioms: [propext, Classical.choice, Quot.sound]
+@PR034V9.factor_balanced : ∀ {p : Nat}, PR034V9.Prime p → PR034V9.total p (PR034V9.factor p) = 0
+'PR034V9.factor_balanced' depends on axioms: [propext, Quot.sound]
+@PR034V9.tensor_weights : ∀ {ps : PR034V9.Labels}, PR034V9.Primes ps → PR034V9.Weights ps (PR034V9.tensor ps)
+'PR034V9.tensor_weights' depends on axioms: [propext, Quot.sound]
+@PR034V9.Projection.positive : ∀ {ps ss : PR034V9.Labels} {q : Nat} {f g w : PR034V9.Table},
+  PR034V9.Projection ps q f ss g →
+    PR034V9.Weights ss w → ∃ σ, PR034V9.Permutes σ ∧ 0 < PR034V9.dot ps f (PR034V9.relabel σ w)
+'PR034V9.Projection.positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+@PR034V9.choose_plain : ∀ {ps : PR034V9.Labels} {q : Nat} {f : PR034V9.Table},
+  PR034V9.Primes ps →
+    PR034V9.Uses ps f →
+      PR034V9.Active q f → ∃ ss σ, PR034V9.Permutes σ ∧ PR034V9.Chosen ps q f ss (PR034V9.relabel σ (PR034V9.tensor ss))
+'PR034V9.choose_plain' depends on axioms: [propext, Classical.choice, Quot.sound]
+@PR034V9.choose_peak : ∀ {ps : PR034V9.Labels} {q l : Nat} {f : PR034V9.Table},
+  PR034V9.Primes ps →
+    PR034V9.Uses ps f →
+      PR034V9.Active q f →
+        PR034V9.Prime l →
+          l < q →
+            ¬PR034V9.Active l f → ∃ ss w K, PR034V9.Chosen ps q f ss w ∧ 0 < K ∧ K ≤ 48 + 4 * ↑q ∧ PR034V9.Peak q K w
+'PR034V9.choose_peak' depends on axioms: [propext, Classical.choice, Quot.sound]
+@PR034V9.diagonal : ∀ {ps : PR034V9.Labels},
+  PR034V9.Primes ps → ∀ (x : PR034V9.Point), ∃ i, i < PR034V9.size ps ∧ PR034V9.Agrees ps (PR034V9.diag i) x
+'PR034V9.diagonal' depends on axioms: [propext, Classical.choice, Quot.sound]
+@PR034V9.read_tab : ∀ {ps : PR034V9.Labels} {β : Type u_1} (pr : PR034V9.Primes ps) {s : Nat → β},
+  PR034V9.Period (PR034V9.size ps) s → PR034V9.readBox (PR034V9.tab pr s) = s
+'PR034V9.read_tab' depends on axioms: [propext, Classical.choice, Quot.sound]
+@PR034V9.tab_active_iff : ∀ {ps : PR034V9.Labels} {p : Nat} {s : PR034V9.Seq} (pr : PR034V9.Primes ps),
+  p ∈ ps →
+    PR034V9.Period (PR034V9.size ps) s → (PR034V9.Active p (PR034V9.tab pr s) ↔ ¬PR034V9.Period (PR034V9.step ps p) s)
+'PR034V9.tab_active_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+@PR034V9.inactive_equal : ∀ {ps : PR034V9.Labels} {f : PR034V9.Table},
+  PR034V9.Primes ps →
+    PR034V9.Uses ps f → (∀ (p : Nat), p ∈ ps → ¬PR034V9.Active p f) → ∀ (x y : PR034V9.Point), f x = f y
+'PR034V9.inactive_equal' depends on axioms: [propext, Classical.choice, Quot.sound]
+@PR034V9.shift_read : ∀ {ps : PR034V9.Labels} {p : Nat} {α : Sort u_1} {g : PR034V9.Point → α},
+  PR034V9.Primes ps →
+    p ∈ ps →
+      PR034V9.Uses ps g →
+        ∀ (i t : Nat),
+          PR034V9.readBox g (i + t * PR034V9.step ps p) = g (PR034V9.put (PR034V9.diag i) p (i + t * PR034V9.step ps p))
+'PR034V9.shift_read' depends on axioms: [propext, Classical.choice, Quot.sound]
+@PR034V9.detects_variation : ∀ {ps : PR034V9.Labels} {s : PR034V9.Seq},
+  PR034V9.Primes ps →
+    PR034V9.Period (PR034V9.size ps) s → PR034V9.Varies s → ∃ p, p ∈ ps ∧ ¬PR034V9.Period (PR034V9.step ps p) s
+'PR034V9.detects_variation' depends on axioms: [propext, Classical.choice, Quot.sound]
+@PR034V9.stride_sum : ∀ {p d : Nat} {s : PR034V9.Seq},
+  0 < p → p.Coprime d → PR034V9.Period p s → ∀ (a : Nat), (PR034V9.total p fun t => s (a + t * d)) = PR034V9.total p s
+'PR034V9.stride_sum' depends on axioms: [propext, Quot.sound]
+@PR034V9.orbit_sum : ∀ {p : Nat} {ps : PR034V9.Labels} {f : PR034V9.Table},
+  PR034V9.Primes ps →
+    p ∈ ps →
+      PR034V9.Uses ps f →
+        ∀ (i : Nat),
+          (PR034V9.total p fun t => PR034V9.readBox f (i + t * PR034V9.step ps p)) = PR034V9.axis p f (PR034V9.diag i)
+'PR034V9.orbit_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+@PR034V9.choose_single : ∀ {ps : PR034V9.Labels} {q : Nat} {s : PR034V9.Seq},
+  PR034V9.Primes ps →
+    PR034V9.Period (PR034V9.size ps) s →
+      q ∈ ps → ¬PR034V9.Period (PR034V9.step ps q) s → ∃ ss w, PR034V9.Selection ps q s ss w
+'PR034V9.choose_single' depends on axioms: [propext, Classical.choice, Quot.sound]
+@PR034V9.choose_multi : ∀ {ps : PR034V9.Labels} {q l : Nat} {s : PR034V9.Seq},
+  PR034V9.Primes ps →
+    PR034V9.Period (PR034V9.size ps) s →
+      q ∈ ps →
+        ¬PR034V9.Period (PR034V9.step ps q) s →
+          PR034V9.Prime l →
+            l < q →
+              (l ∈ ps → PR034V9.Period (PR034V9.step ps l) s) →
+                ∃ ss w K, PR034V9.Selection ps q s ss w ∧ 0 < K ∧ K ≤ 48 + 4 * ↑q ∧ PR034V9.Maximum ps q K w
+'PR034V9.choose_multi' depends on axioms: [propext, Classical.choice, Quot.sound]
+@PR034V9.OnePer.fit : ∀ {ps : PR034V9.Labels} {q : Nat} {o : PR034V9.Mask},
+  PR034V9.OnePer ps q o →
+    3 ≤ q → ∀ (i j : Nat), ∃ t, t < q ∧ o (i + t * PR034V9.step ps q) = false ∧ o (j + t * PR034V9.step ps q) = false
+'PR034V9.OnePer.fit' depends on axioms: [propext, Quot.sound]
+@PR034V9.mark_avoid : ∀ {ps : PR034V9.Labels} {q : Nat},
+  PR034V9.Primes ps →
+    q ∈ ps → 3 ≤ q → ∀ (i j : Nat), ∃ o, PR034V9.Period q o ∧ PR034V9.OnePer ps q o ∧ o i = false ∧ o j = false
+'PR034V9.mark_avoid' depends on axioms: [propext, Classical.choice, Quot.sound]
+@PR034V9.mark_peak : ∀ {ps ss : PR034V9.Labels} {q : Nat} {w : PR034V9.Seq} {K : Int},
+  PR034V9.Primes ps →
+    PR034V9.Primes ss →
+      ss ⊆ ps →
+        q ∈ ss →
+          PR034V9.Period (PR034V9.size ss) w →
+            PR034V9.Maximum ps q K w →
+              ∃ o, PR034V9.Period (PR034V9.size ss) o ∧ PR034V9.OnePer ps q o ∧ ∀ (i : Nat), o i = true → w i = K
+'PR034V9.mark_peak' depends on axioms: [propext, Classical.choice, Quot.sound]
+@PR034V9.Plan.cap_total : ∀ {ps : PR034V9.Labels} {v : PR034V9.Seq} {a : PR034V9.Plan} {K : Int},
+  (∀ (i : Nat), a.w i ≤ K) →
+    (∀ (i : Nat), a.mark i = true → a.w i = K) →
+      (∀ (i : Nat), i < PR034V9.size ps → a.mark i = false → 0 < v i) →
+        PR034V9.weighted (PR034V9.size ps) v a.w ≤ PR034V9.total (PR034V9.size ps) v * K
+'PR034V9.Plan.cap_total' depends on axioms: [propext, Quot.sound]
+@PR034V9.Plan.gate_sound : ∀ {ps : PR034V9.Labels} {v : PR034V9.Seq} {a : PR034V9.Plan},
+  PR034V9.Primes ps →
+    PR034V9.Plan.Valid ps a →
+      PR034V9.Plan.Gate ps a v →
+        0 < PR034V9.weighted (PR034V9.size ps) v a.w →
+          0 < PR034V9.total (PR034V9.size ps) v ∧ ∀ (p : Nat), p ∈ a.chosen → ¬PR034V9.Period (PR034V9.step ps p) v
+'PR034V9.Plan.gate_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+@PR034V9.Plan.ready_sign : ∀ {ps : PR034V9.Labels} {q i : Nat} {v : PR034V9.Seq} {o : PR034V9.Mask},
+  PR034V9.Primes ps →
+    q ∈ ps →
+      0 < PR034V9.total (PR034V9.size ps) v →
+        i < PR034V9.size ps →
+          PR034V9.signs v i ≠ PR034V9.signs v (i + PR034V9.step ps q) →
+            PR034V9.Period q o →
+              o i = false →
+                o (i + PR034V9.step ps q) = false →
+                  PR034V9.Plan.Ready ps q v { chosen := [q], w := PR034V9.ones, mark := o }
+'PR034V9.Plan.ready_sign' depends on axioms: [propext, Quot.sound]
+@PR034V9.Plan.single : ∀ {ps : PR034V9.Labels} {v : PR034V9.Seq},
+  PR034V9.Primes ps →
+    ps ≠ [] →
+      PR034V9.Period (PR034V9.size ps) v →
+        0 < PR034V9.total (PR034V9.size ps) v →
+          (∀ (p : Nat), p ∈ ps → ¬PR034V9.Period (PR034V9.step ps p) v) →
+            ∃ q a, PR034V9.Plan.Ready ps q v a ∧ a.mark = PR034V9.Shut
+'PR034V9.Plan.single' depends on axioms: [propext, Classical.choice, Quot.sound]
+@PR034V9.Plan.multi : ∀ {ps : PR034V9.Labels} {q l : Nat} {v : PR034V9.Seq},
+  PR034V9.Primes ps →
+    PR034V9.Period (PR034V9.size ps) v →
+      0 < PR034V9.total (PR034V9.size ps) v →
+        q ∈ ps →
+          ¬PR034V9.Period (PR034V9.step ps q) v →
+            PR034V9.Prime l →
+              l < q →
+                (l ∈ ps → PR034V9.Period (PR034V9.step ps l) v) →
+                  ¬PR034V9.Period (PR034V9.step ps q) (PR034V9.signs v) ∨ ¬PR034V9.Varies (PR034V9.signs v) →
+                    ∃ a, PR034V9.Plan.Ready ps q v a ∧ PR034V9.OnePer ps q a.mark
+'PR034V9.Plan.multi' depends on axioms: [propext, Classical.choice, Quot.sound]
+@PR034V9.detecting_cut : ∀ {f : PR034V9.Seq} {n p h : Nat},
+  PR034V9.Period n f → 0 < n → 0 < h → ¬PR034V9.Period (p * h) f → ∃ s, s < h ∧ ¬PR034V9.Period p (PR034V9.block f h s)
+'PR034V9.detecting_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+@PR034V9.Covers.reduce : ∀ {ps : PR034V9.Labels} {C : List Nat} {h : Nat} {x : PR034V9.Seq},
+  PR034V9.Covers ps x h C → (∀ (t : Nat), t ∈ C → t < h) → ∃ A, A ⊆ C ∧ PR034V9.Family ps x h A
+'PR034V9.Covers.reduce' depends on axioms: [propext, Classical.choice, Quot.sound]
+@PR034V9.Family.largest : ∀ {ps : PR034V9.Labels} {C : List Nat} {h : Nat} {x : PR034V9.Seq},
+  PR034V9.Family ps x h C →
+    PR034V9.Primes ps →
+      ∀ (permit : Nat → Prop),
+        (∃ t, t ∈ C ∧ permit t) →
+          ∃ s,
+            s ∈ C ∧
+              permit s ∧
+                ∃ q,
+                  PR034V9.Private ps x h C s q ∧ ((∀ (t : Nat), t ∈ C → permit t → t = s) ∨ PR034V9.Smaller ps x h s q)
+'PR034V9.Family.largest' depends on axioms: [propext, Classical.choice, Quot.sound]
+@PR034V9.Family.initial : ∀ {ps : PR034V9.Labels} {C : List Nat} {h : Nat} {x : PR034V9.Seq},
+  PR034V9.Family ps x h C → PR034V9.Primes ps → ps ≠ [] → ∃ s, PR034V9.Focus ps x h C s
+'PR034V9.Family.initial' depends on axioms: [propext, Classical.choice, Quot.sound]
+@PR034V9.lift_missing : ∀ {ps qs : PR034V9.Labels} {h t p L : Nat} {x : PR034V9.Seq},
+  PR034V9.size ps = PR034V9.size qs * L →
+    p ∈ qs →
+      PR034V9.Period (PR034V9.step ps p) (PR034V9.block x h (t % h)) →
+        PR034V9.Period (PR034V9.step qs p) (PR034V9.block x (L * h) t)
+'PR034V9.lift_missing' depends on axioms: [propext, Classical.choice, Quot.sound]
+@PR034V9.Family.coarsen : ∀ {ps qs : PR034V9.Labels} {C : List Nat} {h L : Nat} {x : PR034V9.Seq},
+  PR034V9.Family ps x h C →
+    PR034V9.Primes ps →
+      PR034V9.Period (PR034V9.size ps * h) x →
+        PR034V9.size ps = PR034V9.size qs * L →
+          0 < L → qs ⊆ ps → ∃ B, B ⊆ PR034V9.lifts C h L ∧ PR034V9.Family qs x (L * h) B
+'PR034V9.Family.coarsen' depends on axioms: [propext, Classical.choice, Quot.sound]
+@PR034V9.Private.parent : ∀ {ps qs : PR034V9.Labels} {C : List Nat} {h s t q L : Nat} {x : PR034V9.Seq},
+  PR034V9.Private ps x h C s q →
+    PR034V9.size ps = PR034V9.size qs * L → q ∈ qs → t ∈ PR034V9.lifts C h L → PR034V9.Sees qs x (L * h) t q → t % h = s
+'PR034V9.Private.parent' depends on axioms: [propext, Classical.choice, Quot.sound]
+@PR034V9.lifted_focus : ∀ {ps qs : PR034V9.Labels} {C B : List Nat} {h s q L : Nat} {x : PR034V9.Seq},
+  PR034V9.Private ps x h C s q →
+    PR034V9.Smaller ps x h s q →
+      PR034V9.size ps = PR034V9.size qs * L →
+        PR034V9.Primes qs →
+          qs ⊆ ps →
+            q ∈ qs →
+              B ⊆ PR034V9.lifts C h L → PR034V9.Family qs x (L * h) B → ∃ u, u % h = s ∧ PR034V9.Focus qs x (L * h) B u
+'PR034V9.lifted_focus' depends on axioms: [propext, Classical.choice, Quot.sound]
+@PR034V9.prune : ∀ {ps : PR034V9.Labels} {C : List Nat} {h s q : Nat} {x : PR034V9.Seq},
+  PR034V9.Primes ps →
+    PR034V9.Period (PR034V9.size ps * h) x →
+      PR034V9.Family ps x h C →
+        PR034V9.Private ps x h C s q →
+          PR034V9.Smaller ps x h s q →
+            PR034V9.Varies (PR034V9.signs (PR034V9.block x h s)) →
+              PR034V9.Period (PR034V9.step ps q) (PR034V9.signs (PR034V9.block x h s)) →
+                ∃ qs L B u, PR034V9.Pruned ps x h s qs L B u
+'PR034V9.prune' depends on axioms: [propext, Classical.choice, Quot.sound]
+@PR034V9.fit_probe : ∀ {ps qs : PR034V9.Labels} {h s d u p q : Nat} {x : PR034V9.Seq} {o : PR034V9.Mask},
+  PR034V9.Primes ps →
+    PR034V9.Period (PR034V9.size ps * d) x →
+      0 < d →
+        u % d = s →
+          p ∈ ps →
+            q ∈ qs →
+              d ∣ h →
+                PR034V9.size ps * d = PR034V9.size qs * h →
+                  PR034V9.Period (PR034V9.size qs) o →
+                    PR034V9.CanFit qs q o →
+                      ¬PR034V9.Period (PR034V9.step ps p) (PR034V9.signs (PR034V9.block x d s)) →
+                        PR034V9.Period (PR034V9.step ps q) (PR034V9.signs (PR034V9.block x d s)) →
+                          PR034V9.Probe (PR034V9.size ps * d) h u d p o x
+'PR034V9.fit_probe' depends on axioms: [propext, Classical.choice, Quot.sound]
+@PR034V9.Stage.extend : ∀ {ps qs : PR034V9.Labels} {n h s q L u : Nat} {C B ds : List Nat} {x : PR034V9.Seq}
+  {z : PR034V9.Stage},
+  PR034V9.Primes ps →
+    PR034V9.Period n x →
+      0 < h →
+        n = PR034V9.size ps * h →
+          PR034V9.Pruned ps x h s qs L B u →
+            PR034V9.Stage.Route qs n x z ds C q →
+              PR034V9.Stage.Aligned (L * h) u z ds →
+                PR034V9.Stage.Route ps n x z (h :: ds) C q ∧ PR034V9.Stage.Aligned h s z (h :: ds)
+'PR034V9.Stage.extend' depends on axioms: [propext, Classical.choice, Quot.sound]
+@PR034V9.Stage.reach : ∀ {ps : PR034V9.Labels} {n h s : Nat} {C : List Nat} {x : PR034V9.Seq},
+  PR034V9.Primes ps →
+    ps ≠ [] →
+      n = PR034V9.size ps * h →
+        0 < h →
+          PR034V9.Period n x →
+            0 < PR034V9.total n x →
+              PR034V9.Family ps x h C →
+                PR034V9.Focus ps x h C s →
+                  ∃ z ds B q, PR034V9.Stage.Route ps n x z ds B q ∧ PR034V9.Stage.Aligned h s z ds
+'PR034V9.Stage.reach' depends on axioms: [propext, Classical.choice, Quot.sound]
+@PR034V9.Stage.route_exists : ∀ {ps : PR034V9.Labels} {n : Nat} {x : PR034V9.Seq},
+  PR034V9.Data ps n x → ps ≠ [] → PR034V9.Qualifies ps n x → ∃ z ds B q, PR034V9.Stage.Route ps n x z ds B q
+'PR034V9.Stage.route_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+@PR034V9.Stage.earlier_sound : ∀ {T : PR034V9.Labels} {n : Nat} {ds : List Nat} {x : PR034V9.Seq} {z : PR034V9.Stage},
+  PR034V9.Stage.Shape T n z ds → PR034V9.Stage.Earlier T n z ds x → PR034V9.Qualifies z.ps n x → PR034V9.Qualifies T n x
+'PR034V9.Stage.earlier_sound' depends on axioms: [propext, Quot.sound]
+@PR034V9.mixed : ∀ {b m p q : Nat} {y : PR034V9.Seq},
+  PR034V9.Period (b * m) y →
+    0 < b →
+      0 < m →
+        (∀ (s : Nat), s < m → PR034V9.Period p (PR034V9.block y m s) ∨ PR034V9.Period q (PR034V9.block y m s)) →
+          PR034V9.Period (q * m) (PR034V9.delta y (p * m))
+'PR034V9.mixed' depends on axioms: [propext, Quot.sound]
+@PR034V9.mixed_zero : ∀ {b m p q : Nat} {y : PR034V9.Seq},
+  PR034V9.Period (b * m) y →
+    0 < b →
+      0 < m →
+        (∀ (s : Nat), s < m → PR034V9.Period p (PR034V9.block y m s) ∨ PR034V9.Period q (PR034V9.block y m s)) →
+          ∀ (i : Nat), y (i + q * m + p * m) - y (i + q * m) - y (i + p * m) + y i = 0
+'PR034V9.mixed_zero' depends on axioms: [propext, Quot.sound]
+@PR034V9.retain_open : ∀ {m p q : Nat} {y : PR034V9.Seq} {ps : PR034V9.Labels} {o : PR034V9.Mask},
+  PR034V9.OnePer ps q o →
+    0 < m →
+      PR034V9.Period (PR034V9.step ps q * m) (PR034V9.delta y (p * m)) →
+        ¬PR034V9.Period (p * m) y → ∃ i j, j < m ∧ o i = true ∧ y (i * m + j) ≠ y ((i + p) * m + j)
+'PR034V9.retain_open' depends on axioms: [propext, Classical.choice, Quot.sound]
+@PR034V9.Ordered.partition : ∀ {h : Nat} {js : List Nat},
+  PR034V9.Ordered h js → PR034V9.Partition h js.length (PR034V9.gaps h js)
+'PR034V9.Ordered.partition' depends on axioms: [propext, Quot.sound]
+@PR034V9.Family.retains : ∀ {ps : PR034V9.Labels} {C : List Nat} {h p s : Nat} {x : PR034V9.Seq},
+  PR034V9.Family ps x h C →
+    s ∈ C →
+      PR034V9.Primes ps →
+        PR034V9.Period (PR034V9.size ps * h) x →
+          p ∈ ps →
+            ¬PR034V9.Period (PR034V9.step ps p * (PR034V9.offsets h s C).length)
+                (PR034V9.splitAt x h s (PR034V9.offsets h s C))
+'PR034V9.Family.retains' depends on axioms: [propext, Classical.choice, Quot.sound]
+@PR034V9.Private.disjoint : ∀ {ps : PR034V9.Labels} {C : List Nat} {h p q s : Nat} {x : PR034V9.Seq},
+  PR034V9.Private ps x h C s q →
+    s < h →
+      s ∈ C →
+        PR034V9.Period (PR034V9.step ps p) (PR034V9.block x h s) →
+          ∀ (j : Nat),
+            j < (PR034V9.offsets h s C).length →
+              have js := PR034V9.offsets h s C;
+              have y := PR034V9.splitAt x h s js;
+              PR034V9.Period (PR034V9.step ps p) (PR034V9.block y js.length j) ∨
+                PR034V9.Period (PR034V9.step ps q) (PR034V9.block y js.length j)
+'PR034V9.Private.disjoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+@PR034V9.pack_at : ∀ {g : PR034V9.Width} {i j : Nat} (h : PR034V9.Proper g) (u : PR034V9.Portions),
+  j < g i → PR034V9.pack h u (PR034V9.span g i + j) = u i j
+'PR034V9.pack_at' depends on axioms: [propext, Classical.choice, Quot.sound]
+@PR034V9.pack_sum : ∀ {g : PR034V9.Width} (h : PR034V9.Proper g) (u : PR034V9.Portions) (b : Nat),
+  PR034V9.total (PR034V9.span g b) (PR034V9.pack h u) = PR034V9.total b fun i => PR034V9.total (g i) (u i)
+'PR034V9.pack_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+@PR034V9.pack_period : ∀ {g : PR034V9.Width} {p : Nat} {u : PR034V9.Portions} (h : PR034V9.Proper g),
+  PR034V9.Period p g →
+    (∀ (i j : Nat), j < g i → u (i + p) j = u i j) → PR034V9.Period (PR034V9.span g p) (PR034V9.pack h u)
+'PR034V9.pack_period' depends on axioms: [propext, Classical.choice, Quot.sound]
+@PR034V9.portion_period : ∀ {g : PR034V9.Width} {p : Nat} {u : PR034V9.Portions} (h : PR034V9.Proper g),
+  PR034V9.Period p g →
+    PR034V9.Period (PR034V9.span g p) (PR034V9.pack h u) → ∀ (i j : Nat), j < g i → u (i + p) j = u i j
+'PR034V9.portion_period' depends on axioms: [propext, Classical.choice, Quot.sound]
+@PR034V9.Plan.out_sum : ∀ {m : Nat} (a : PR034V9.Plan) (b : Nat) (mp : 0 < m) (y : PR034V9.Seq),
+  PR034V9.total (a.len b m) (a.out mp y) = PR034V9.weighted b (PR034V9.block y m 0) a.w
+'PR034V9.Plan.out_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+@PR034V9.Plan.out_period : ∀ {m d : Nat} {y : PR034V9.Seq} {a : PR034V9.Plan},
+  PR034V9.Period d a.mark →
+    PR034V9.Period d a.w → ∀ (mp : 0 < m), PR034V9.Period (d * m) y → PR034V9.Period (a.len d m) (a.out mp y)
+'PR034V9.Plan.out_period' depends on axioms: [propext, Classical.choice, Quot.sound]
+@PR034V9.Plan.valid_length : ∀ {ps : PR034V9.Labels} {p : Nat} {a : PR034V9.Plan},
+  PR034V9.Plan.Valid ps a →
+    PR034V9.Primes ps →
+      p ∈ PR034V9.Rem ps a.chosen → ∀ (m : Nat), a.len (PR034V9.size ps) m = p * a.len (PR034V9.step ps p) m
+'PR034V9.Plan.valid_length' depends on axioms: [propext, Classical.choice, Quot.sound]
+@PR034V9.Plan.valid_shift : ∀ {ps : PR034V9.Labels} {p : Nat} {a : PR034V9.Plan},
+  PR034V9.Plan.Valid ps a →
+    PR034V9.Primes ps →
+      p ∈ PR034V9.Rem ps a.chosen → ∀ (m : Nat), a.len (PR034V9.size ps) m / p = a.len (PR034V9.step ps p) m
+'PR034V9.Plan.valid_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+@PR034V9.Plan.out_reflect : ∀ {m d : Nat} {y : PR034V9.Seq} {a : PR034V9.Plan},
+  PR034V9.Period d a.mark →
+    PR034V9.Period d a.w →
+      (∀ (i : Nat), a.w i ≠ 0) →
+        ∀ (mp : 0 < m),
+          PR034V9.Period (a.len d m) (a.out mp y) →
+            PR034V9.Period d (PR034V9.block y m 0) ∧
+              ∀ (i j : Nat), j < m → a.mark i = true → y ((i + d) * m + j) = y (i * m + j)
+'PR034V9.Plan.out_reflect' depends on axioms: [propext, Classical.choice, Quot.sound]
+@PR034V9.Plan.transfer_sound : ∀ {ps : PR034V9.Labels} {m : Nat} {y : PR034V9.Seq} {a : PR034V9.Plan},
+  PR034V9.Primes ps →
+    PR034V9.Plan.Valid ps a →
+      ∀ (mp : 0 < m),
+        PR034V9.Period (PR034V9.size ps * m) y →
+          PR034V9.Plan.Gate ps a (PR034V9.block y m 0) →
+            PR034V9.Qualifies (PR034V9.Rem ps a.chosen) (a.len (PR034V9.size ps) m) (a.out mp y) →
+              PR034V9.Qualifies ps (PR034V9.size ps * m) y
+'PR034V9.Plan.transfer_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+@PR034V9.Plan.transfer_cover : ∀ {ps : PR034V9.Labels} {m q : Nat} {y : PR034V9.Seq} {a : PR034V9.Plan},
+  PR034V9.Primes ps →
+    ∀ (mp : 0 < m),
+      PR034V9.Period (PR034V9.size ps * m) y →
+        PR034V9.Plan.Ready ps q (PR034V9.block y m 0) a →
+          (∀ (p : Nat),
+              p ∈ PR034V9.Rem ps a.chosen →
+                ¬PR034V9.Period (PR034V9.step ps p) (PR034V9.block y m 0) ∨
+                  PR034V9.OnePer ps q a.mark ∧
+                    ¬PR034V9.Period (PR034V9.step ps p * m) y ∧
+                      ∀ (s : Nat),
+                        s < m →
+                          PR034V9.Period (PR034V9.step ps p) (PR034V9.block y m s) ∨
+                            PR034V9.Period (PR034V9.step ps q) (PR034V9.block y m s)) →
+            PR034V9.Qualifies (PR034V9.Rem ps a.chosen) (a.len (PR034V9.size ps) m) (a.out mp y)
+'PR034V9.Plan.transfer_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+@PR034V9.Stage.Route.out_yes : ∀ {C : List Nat} {q : Nat} {x : PR034V9.Seq} {z : PR034V9.Stage} {n : Nat}
+  {T ds : PR034V9.Labels} (a : PR034V9.Stage.Route T n x z ds C q),
+  PR034V9.Period n x →
+    have js := PR034V9.offsets z.h z.s C;
+    PR034V9.Qualifies z.next (z.a.len (PR034V9.size z.ps) js.length) (z.a.out ⋯ (PR034V9.splitAt x z.h z.s js))
+'PR034V9.Stage.Route.out_yes' depends on axioms: [propext, Classical.choice, Quot.sound]
+@PR034V9.Branch.cover : ∀ {T : PR034V9.Labels} {n : Nat} {x : PR034V9.Seq},
+  PR034V9.Data T n x → T ≠ [] → PR034V9.Qualifies T n x → ∃ e, e.test x ∧ PR034V9.Qualifies e.labels e.count (e.emit x)
+'PR034V9.Branch.cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+@PR034V9.Branch.sound : ∀ {T : PR034V9.Labels} {n : Nat} {x : PR034V9.Seq} (e : PR034V9.Branch T n),
+  PR034V9.Period n x → e.test x → PR034V9.Qualifies e.labels e.count (e.emit x) → PR034V9.Qualifies T n x
+'PR034V9.Branch.sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+@PR034V9.Branch.branch_iff : ∀ {T : PR034V9.Labels} {n : Nat} {x : PR034V9.Seq},
+  PR034V9.Data T n x →
+    T ≠ [] → (PR034V9.Qualifies T n x ↔ ∃ e, e.test x ∧ PR034V9.Qualifies e.labels e.count (e.emit x))
+'PR034V9.Branch.branch_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+@PR034V9.Branch.determine : ∀ {T : PR034V9.Labels} {n : Nat} (e g : PR034V9.Branch T n), e.code = g.code → e = g
+'PR034V9.Branch.determine' depends on axioms: [propext, Classical.choice, Quot.sound]
+PR034V9.Branch.finite : ∀ (T : PR034V9.Labels) (n : Nat), PR034V9.Enumerated (PR034V9.Branch T n)
+'PR034V9.Branch.finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+PR034V9.Certificate.finite : ∀ (T : PR034V9.Labels) (n : Nat), PR034V9.Enumerated (PR034V9.Certificate T n)
+'PR034V9.Certificate.finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+@PR034V9.Certificate.complete : ∀ {T : PR034V9.Labels} {n : Nat} {x : PR034V9.Seq},
+  PR034V9.Data T n x → PR034V9.Qualifies T n x → ∃ c, c.accepts x
+'PR034V9.Certificate.complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+@PR034V9.Certificate.sound : ∀ {T : PR034V9.Labels} {n : Nat} {x : PR034V9.Seq} (c : PR034V9.Certificate T n),
+  PR034V9.Period n x → c.accepts x → PR034V9.Qualifies T n x
+'PR034V9.Certificate.sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+@PR034V9.Certificate.depth_le : ∀ {T : PR034V9.Labels} {n : Nat} (c : PR034V9.Certificate T n), c.depth ≤ List.length T
+'PR034V9.Certificate.depth_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+PR034V9.finite_test : ∀ (T : PR034V9.Labels) (n : Nat),
+  ∃ menu,
+    (∀ (c : PR034V9.Certificate T n), c ∈ menu → c.depth ≤ List.length T) ∧
+      ∀ (x : PR034V9.Seq), PR034V9.Data T n x → (PR034V9.Qualifies T n x ↔ ∃ c, c ∈ menu ∧ c.accepts x)
+'PR034V9.finite_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+@PR034V9.Refinement.equation : ∀ {a b : PR034V9.Width} {n : Nat} (r : PR034V9.Refinement a b),
+  0 < n →
+    ∀ (x y : PR034V9.Seq),
+      PR034V9.Period (PR034V9.span a n) y →
+        (∀ (i j : Nat),
+            j < a i →
+              y (PR034V9.span a i + j) =
+                PR034V9.win x (PR034V9.span b i + r.inner i j) (r.inner i (j + 1) - r.inner i j)) →
+          (r.grouping n).apply PR034V9.ones x = y
+'PR034V9.Refinement.equation' depends on axioms: [propext, Classical.choice, Quot.sound]
+@PR034V9.Branch.Level.raw_eq : ∀ {T : PR034V9.Labels} {n d : Nat} {e : PR034V9.Branch T n} (a : e.Level d)
+  (x : PR034V9.Seq) (i j : Nat),
+  e.values d x i j =
+    PR034V9.win (PR034V9.rot e.z.s x) (PR034V9.span (PR034V9.unitWidth e.z.h) i + a.raw.inner i j)
+      (a.raw.inner i (j + 1) - a.raw.inner i j)
+'PR034V9.Branch.Level.raw_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+@PR034V9.Branch.Level.from_raw : ∀ {T : PR034V9.Labels} {n d : Nat} {e : PR034V9.Branch T n} {x : PR034V9.Seq}
+  (a : e.Level d),
+  PR034V9.Period n x → (a.raw.grouping (PR034V9.size e.z.ps)).apply PR034V9.ones (PR034V9.rot e.z.s x) = a.vector x
+'PR034V9.Branch.Level.from_raw' depends on axioms: [propext, Classical.choice, Quot.sound]
+@PR034V9.Branch.Level.merge_eq : ∀ {T : PR034V9.Labels} {n d k : Nat} {e : PR034V9.Branch T n} (a : e.Level d)
+  (b : e.Level k) (div : d ∣ k) (x : PR034V9.Seq) (i j : Nat),
+  j < e.widths k i →
+    e.values k x i j =
+      PR034V9.win (a.vector x) (PR034V9.span (e.widths d) i + (a.merge b div).inner i j)
+        ((a.merge b div).inner i (j + 1) - (a.merge b div).inner i j)
+'PR034V9.Branch.Level.merge_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+@PR034V9.Branch.Level.descend : ∀ {T : PR034V9.Labels} {n d k : Nat} {e : PR034V9.Branch T n} {F : PR034V9.ClassOf}
+  {P : PR034V9.Test},
+  PR034V9.Laws F →
+    ∀ (a : e.Level d) (b : e.Level k),
+      d ∣ k → PR034V9.Along F n (e.slots k) b.vector P → PR034V9.Along F n (e.slots d) a.vector P
+'PR034V9.Branch.Level.descend' depends on axioms: [propext, Classical.choice, Quot.sound]
+@PR034V9.Branch.Level.observed : ∀ {T : PR034V9.Labels} {n d : Nat} {e : PR034V9.Branch T n} (a : e.Level d)
+  (x : PR034V9.Seq) (i : Nat),
+  e.z.a.mark (i / (e.z.h / d)) = false →
+    a.vector x (PR034V9.span (e.widths d) (i / (e.z.h / d)) + i % (e.z.h / d)) = PR034V9.block x d e.z.s i
+'PR034V9.Branch.Level.observed' depends on axioms: [propext, Classical.choice, Quot.sound]
+@PR034V9.Branch.Level.signal_eq : ∀ {T : PR034V9.Labels} {n d : Nat} {e : PR034V9.Branch T n} (a : e.Level d)
+  (x : PR034V9.Seq), e.signal d x = PR034V9.profile (e.slots d) (a.vector x)
+'PR034V9.Branch.Level.signal_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+@PR034V9.Branch.transfer_tests : ∀ {T : PR034V9.Labels} {n : Nat} {x y : PR034V9.Seq} (e : PR034V9.Branch T n),
+  PR034V9.Period n x → PR034V9.Period n y → e.Same (e.z.h :: e.ds) x y → e.test x → e.test y
+'PR034V9.Branch.transfer_tests' depends on axioms: [propext, Classical.choice, Quot.sound]
+@PR034V9.Branch.finite_records : ∀ {T : PR034V9.Labels} {n : Nat} (e : PR034V9.Branch T n), PR034V9.Enumerated e.Record
+'PR034V9.Branch.finite_records' depends on axioms: [propext, Classical.choice, Quot.sound]
+@PR034V9.Branch.via_record : ∀ {T : PR034V9.Labels} {n : Nat} {x : PR034V9.Seq} (e : PR034V9.Branch T n),
+  PR034V9.Period n x → (e.test x ↔ ∃ p, e.Same (e.z.h :: e.ds) x p.witness)
+'PR034V9.Branch.via_record' depends on axioms: [propext, Classical.choice, Quot.sound]
+@PR034V9.Branch.scaled : ∀ {T : PR034V9.Labels} {n : Nat} {F : PR034V9.ClassOf} {P : PR034V9.Test},
+  PR034V9.Laws F →
+    ∀ (e : PR034V9.Branch T n), F e.count P → PR034V9.Along F n (e.slots e.z.h) ⋯.vector fun x => P (e.emit x)
+'PR034V9.Branch.scaled' depends on axioms: [propext, Classical.choice, Quot.sound]
+@PR034V9.Branch.levels_available : ∀ {T : PR034V9.Labels} {n : Nat} {F : PR034V9.ClassOf} {P : PR034V9.Test},
+  PR034V9.Laws F →
+    ∀ (e : PR034V9.Branch T n) (v : PR034V9.Seq),
+      F e.count P →
+        ∀ (ds : List Nat),
+          PR034V9.Nested ds e.z.h →
+            ∃ k,
+              k ∈ e.z.h :: ds ∧
+                ∃ a, PR034V9.Along F n (e.slots k) a.vector fun x => e.Same (e.z.h :: ds) x v ∧ P (e.emit x)
+'PR034V9.Branch.levels_available' depends on axioms: [propext, Classical.choice, Quot.sound]
+@PR034V9.Branch.implement : ∀ {T : PR034V9.Labels} {n : Nat} {F : PR034V9.ClassOf} {P : PR034V9.Test},
+  PR034V9.Laws F → ∀ (e : PR034V9.Branch T n), F e.count P → F n fun x => e.test x ∧ P (e.emit x)
+'PR034V9.Branch.implement' depends on axioms: [propext, Classical.choice, Quot.sound]
+@PR034V9.Certificate.implement : ∀ {T : PR034V9.Labels} {n : Nat} {F : PR034V9.ClassOf},
+  PR034V9.Laws F → ∀ (c : PR034V9.Certificate T n), 0 < n → F n c.accepts
+'PR034V9.Certificate.implement' depends on axioms: [propext, Classical.choice, Quot.sound]
+@PR034V9.signed_of_laws : ∀ {T : PR034V9.Labels} {n : Nat} {F : PR034V9.ClassOf},
+  PR034V9.Laws F → PR034V9.Primes T → 0 < n → (∀ (p : Nat), p ∈ T → p ∣ n) → F n (PR034V9.Qualifies T n)
+'PR034V9.signed_of_laws' depends on axioms: [propext, Classical.choice, Quot.sound]
+@PR034V9.macros : ∀ {N α : Type},
+  PR034V9.Enumerated N →
+    ∀ (g : PR034V9.SyntaxG N α) (r : N → Prop), (∀ (i : N), PR034V9.CFL (g.leaf i)) → PR034V9.CFL (PR034V9.acceptsG g r)
+'PR034V9.macros' depends on axioms: [propext, Classical.choice, Quot.sound]
+@PR034V9.CFL.union : ∀ {α β : Type} {L : β → PR034V9.Lang α},
+  PR034V9.Enumerated β → (∀ (i : β), PR034V9.CFL (L i)) → PR034V9.CFL fun w => ∃ i, L i w
+'PR034V9.CFL.union' depends on axioms: [propext, Classical.choice, Quot.sound]
+@PR034V9.CFL.join : ∀ {α : Type} {L K : PR034V9.Lang α}, PR034V9.CFL L → PR034V9.CFL K → PR034V9.CFL (PR034V9.joinL L K)
+'PR034V9.CFL.join' depends on axioms: [propext, Classical.choice, Quot.sound]
+@PR034V9.CFL.many : ∀ {α : Type} {L : PR034V9.Lang α}, PR034V9.CFL L → PR034V9.CFL (PR034V9.Many L)
+'PR034V9.CFL.many' depends on axioms: [propext, Classical.choice, Quot.sound]
+@PR034V9.CFL.transduce : ∀ {Q α β : Type} {L : PR034V9.Lang α},
+  PR034V9.CFL L →
+    PR034V9.Enumerated Q →
+      ∀ (R : PR034V9.Edges Q α β) (start stop : Q → Prop),
+        (∀ (i : Q) (c : α) (j : Q), PR034V9.CFL (R i c j)) → PR034V9.CFL (PR034V9.transduction R start stop L)
+'PR034V9.CFL.transduce' depends on axioms: [propext, Classical.choice, Quot.sound]
+@PR034V9.CFL.subst : ∀ {α β : Type} {L : PR034V9.Lang α} {H : α → PR034V9.Lang β},
+  PR034V9.CFL L → (∀ (i : α), PR034V9.CFL (H i)) → PR034V9.CFL fun w => ∃ v, L v ∧ PR034V9.Subst H v w
+'PR034V9.CFL.subst' depends on axioms: [propext, Classical.choice, Quot.sound]
+@PR034V9.CFL.hom : ∀ {α β : Type} {L : PR034V9.Lang α},
+  PR034V9.CFL L → ∀ (f : α → List β), PR034V9.CFL fun w => ∃ v, L v ∧ w = List.flatMap f v
+'PR034V9.CFL.hom' depends on axioms: [propext, Classical.choice, Quot.sound]
+@PR034V9.CFL.inverse : ∀ {α β : Type} {L : PR034V9.Lang β},
+  PR034V9.CFL L →
+    ∀ (A : List α) (f : α → List β),
+      (∀ (a : α), a ∈ A → f a ≠ []) → PR034V9.CFL fun w => (∀ (a : α), a ∈ w → a ∈ A) ∧ L (List.flatMap f w)
+'PR034V9.CFL.inverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+@PR034V9.CFL.filter : ∀ {α : Type} {L K : PR034V9.Lang α},
+  PR034V9.CFL L → PR034V9.Regular K → PR034V9.CFL fun w => L w ∧ K w
+'PR034V9.CFL.filter' depends on axioms: [propext, Classical.choice, Quot.sound]
+@PR034V9.CFL.cyclic : ∀ {α : Type} {L : PR034V9.Lang α}, PR034V9.CFL L → PR034V9.CFL (PR034V9.Cyclic L)
+'PR034V9.CFL.cyclic' depends on axioms: [propext, Classical.choice, Quot.sound]
+@PR034V9.Regular.join : ∀ {α : Type} {L K : PR034V9.Lang α},
+  PR034V9.Regular L → PR034V9.Regular K → PR034V9.Regular (PR034V9.joinL L K)
+'PR034V9.Regular.join' depends on axioms: [propext, Classical.choice, Quot.sound]
+@PR034V9.Regular.repeats : ∀ {α : Type} (a : α), PR034V9.Regular fun w => ∃ n, w = List.replicate n a
+'PR034V9.Regular.repeats' depends on axioms: [propext, Classical.choice, Quot.sound]
+@PR034V9.first_unit : ∀ {i : Nat} {b : Bool} {w : PR034V9.Tape},
+  PR034V9.Mono i w →
+    0 < PR034V9.height b w →
+      ∃ u v,
+        w = u ++ (i, b) :: v ∧
+          PR034V9.BalancedWord i u ∧ PR034V9.Mono i v ∧ PR034V9.amount w = PR034V9.unit b + PR034V9.amount v
+'PR034V9.first_unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+@PR034V9.first_return : ∀ {i : Nat} {b : Bool} {w : PR034V9.Tape},
+  PR034V9.BalancedWord i ((i, b) :: w) →
+    ∃ u v, w = u ++ (i, !b) :: v ∧ PR034V9.BalancedWord i u ∧ PR034V9.BalancedWord i v
+'PR034V9.first_return' depends on axioms: [propext, Classical.choice, Quot.sound]
+@PR034V9.Balance.sound : ∀ {i : Nat} {s : PR034V9.Balance.NT} {w : PR034V9.Tape},
+  PR034V9.Parse (PR034V9.Balance.g i) s w → PR034V9.Balance.meaning i s w
+'PR034V9.Balance.sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+@PR034V9.Balance.complete : ∀ {i : Nat} {w : PR034V9.Tape},
+  PR034V9.BalancedWord i w → PR034V9.Parse (PR034V9.Balance.g i) none w
+'PR034V9.Balance.complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+PR034V9.balanced_cfl : ∀ (i : Nat), PR034V9.CFL (PR034V9.BalancedWord i)
+'PR034V9.balanced_cfl' depends on axioms: [propext, Classical.choice, Quot.sound]
+@PR034V9.Grow.charges : ∀ {m : Nat} {v w : PR034V9.Tape},
+  PR034V9.Grow m v w → ∀ (j : Nat), PR034V9.charge j w = PR034V9.charge j v
+'PR034V9.Grow.charges' depends on axioms: [propext, Quot.sound]
+@PR034V9.Grow.mono : ∀ {i m : Nat} {w : PR034V9.Tape},
+  i < m → PR034V9.Mono i w → PR034V9.Grow m (PR034V9.copies i (PR034V9.amount w)) w
+'PR034V9.Grow.mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+@PR034V9.Grow.split : ∀ {m : Nat} {v w : PR034V9.Tape},
+  PR034V9.Grow m v w → ∃ t z, PR034V9.Grow.noise m t ∧ PR034V9.Subst (PR034V9.Grow.extra m) v z ∧ w = t ++ z
+'PR034V9.Grow.split' depends on axioms: [propext]
+@PR034V9.CFL.grow : ∀ {L : PR034V9.Lang PR034V9.Digit},
+  PR034V9.CFL L → ∀ (m : Nat), PR034V9.CFL fun w => ∃ v, L v ∧ PR034V9.Grow m v w
+'PR034V9.CFL.grow' depends on axioms: [propext, Classical.choice, Quot.sound]
+@PR034V9.enc_value : ∀ {n j : Nat} (x : PR034V9.Seq), j < n → PR034V9.charge j (PR034V9.enc n x) = x j
+'PR034V9.enc_value' depends on axioms: [propext, Quot.sound]
+@PR034V9.enc_unique : ∀ {n : Nat} {x y : PR034V9.Seq},
+  0 < n → PR034V9.Period n x → PR034V9.Period n y → PR034V9.enc n x = PR034V9.enc n y → x = y
+'PR034V9.enc_unique' depends on axioms: [propext, Quot.sound]
+PR034V9.Regular.sign : ∀ (i : Nat) (z : Int), PR034V9.Regular (PR034V9.slot i fun a => a.sign = z.sign)
+'PR034V9.Regular.sign' depends on axioms: [propext, Classical.choice, Quot.sound]
+@PR034V9.Regular.format : ∀ {R : Nat → Int → Prop} (n : Nat),
+  (∀ (i : Nat), i < n → PR034V9.Regular (PR034V9.slot i (R i))) →
+    PR034V9.Regular (PR034V9.encoded n (PR034V9.Meets n R))
+'PR034V9.Regular.format' depends on axioms: [propext, Classical.choice, Quot.sound]
+@PR034V9.enc_spin : ∀ {n s : Nat} {x y : PR034V9.Seq} {a b : PR034V9.Tape},
+  PR034V9.Period n x →
+    PR034V9.Period n y →
+      s < n →
+        a ++ b = List.map (PR034V9.spinUnit n s) (PR034V9.enc n y) → PR034V9.enc n x = b ++ a → PR034V9.rot s x = y
+'PR034V9.enc_spin' depends on axioms: [propext, Quot.sound]
+@PR034V9.Grouping.owner_eq : ∀ {n m i j : Nat} (g : PR034V9.Grouping n m),
+  j < m → g.cut j ≤ i → i < g.cut (j + 1) → g.owner i = j
+'PR034V9.Grouping.owner_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+@PR034V9.Grouping.expanded : ∀ {n m i j : Nat} (g : PR034V9.Grouping n m) (r : PR034V9.Seq),
+  g.owner i = j →
+    ∀ (z : Int),
+      PR034V9.Mono j (List.flatMap (g.expand r) (PR034V9.copies i z)) ∧
+        PR034V9.amount (List.flatMap (g.expand r) (PR034V9.copies i z)) = z * r j
+'PR034V9.Grouping.expanded' depends on axioms: [propext, Classical.choice, Quot.sound]
+@PR034V9.Grouping.grow_tape : ∀ {n m : Nat} (g : PR034V9.Grouping n m) (r x : PR034V9.Seq),
+  PR034V9.Grow m (PR034V9.enc m (g.apply r x)) (List.flatMap (g.expand r) (PR034V9.enc n x))
+'PR034V9.Grouping.grow_tape' depends on axioms: [propext, Classical.choice, Quot.sound]
+@PR034V9.Grouping.grow_iff : ∀ {n m : Nat} {y : PR034V9.Seq} (g : PR034V9.Grouping n m) (r x : PR034V9.Seq),
+  0 < m →
+    PR034V9.Period m y →
+      (PR034V9.Grow m (PR034V9.enc m y) (List.flatMap (g.expand r) (PR034V9.enc n x)) ↔ y = g.apply r x)
+'PR034V9.Grouping.grow_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+@PR034V9.CF.congr : ∀ {n : Nat} {P Q : PR034V9.Test},
+  (∀ (x : Nat → Int), PR034V9.Period n x → (P x ↔ Q x)) → PR034V9.CF n P → PR034V9.CF n Q
+'PR034V9.CF.congr' does not depend on any axioms
+@PR034V9.CF.positive : ∀ {n : Nat}, 0 < n → PR034V9.CF n fun x => 0 < PR034V9.total n x
+'PR034V9.CF.positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+@PR034V9.CF.union : ∀ {n : Nat} {α : Type} {F : α → PR034V9.Test},
+  PR034V9.Enumerated α → (∀ (i : α), PR034V9.CF n (F i)) → PR034V9.CF n fun x => ∃ i, F i x
+'PR034V9.CF.union' depends on axioms: [propext, Classical.choice, Quot.sound]
+@PR034V9.CF.restrict : ∀ {n : Nat} {P : PR034V9.Test},
+  0 < n → PR034V9.CF n P → ∀ (v : PR034V9.Seq), PR034V9.CF n fun x => PR034V9.profile n x = PR034V9.profile n v ∧ P x
+'PR034V9.CF.restrict' depends on axioms: [propext, Classical.choice, Quot.sound]
+@PR034V9.CF.rotate : ∀ {n s : Nat} {P : PR034V9.Test},
+  PR034V9.CF n P → s < n → PR034V9.CF n fun x => P (PR034V9.rot s x)
+'PR034V9.CF.rotate' depends on axioms: [propext, Classical.choice, Quot.sound]
+@PR034V9.CF.pull : ∀ {n m : Nat} {P : PR034V9.Test},
+  0 < m →
+    PR034V9.CF m P →
+      ∀ (g : PR034V9.Grouping n m) (r : PR034V9.Seq),
+        (∀ (j : Nat), j < m → r j ≠ 0) → PR034V9.CF n fun x => P (g.apply r x)
+'PR034V9.CF.pull' depends on axioms: [propext, Classical.choice, Quot.sound]
+PR034V9.grammar_laws : PR034V9.Laws PR034V9.CF
+'PR034V9.grammar_laws' depends on axioms: [propext, Classical.choice, Quot.sound]
+@PR034V9.signed_slots : ∀ {n : Nat} {T : PR034V9.Labels},
+  PR034V9.Primes T → 0 < n → (∀ (p : Nat), p ∈ T → p ∣ n) → PR034V9.CFL (PR034V9.encoded n (PR034V9.Qualifies T n))
+'PR034V9.signed_slots' depends on axioms: [propext, Classical.choice, Quot.sound]
+@PR034V9.Frame.recover : ∀ {n : Nat} {y : PR034V9.Seq} {c : Int} {R : PR034V9.Restrictions},
+  0 < n →
+    PR034V9.Period (n * 3) y →
+      PR034V9.Meets (n * 3) (PR034V9.Frame.rule c R) y →
+        ∃ x, PR034V9.Period n x ∧ PR034V9.Meets n R x ∧ y = PR034V9.Frame.pad n c x
+'PR034V9.Frame.recover' depends on axioms: [propext, Quot.sound]
+@PR034V9.Frame.applied : ∀ {n : Nat} {x : PR034V9.Seq} (c : Int),
+  0 < n → PR034V9.Period n x → (PR034V9.Frame.groups n).apply PR034V9.ones (PR034V9.Frame.pad n c x) = fun i => c + x i
+'PR034V9.Frame.applied' depends on axioms: [propext, Quot.sound]
+@PR034V9.Frame.read_all : ∀ {α : Type} (head : Nat → List α) (tick : α) (c : Int) (x : PR034V9.Seq) (n : Nat),
+  List.flatMap (PR034V9.Frame.read head tick) (PR034V9.enc (n * 3) (PR034V9.Frame.pad n c x)) =
+    PR034V9.render n head tick x
+'PR034V9.Frame.read_all' depends on axioms: [propext, Quot.sound]
+@PR034V9.CF.render : ∀ {α : Type} {n : Nat} {P : PR034V9.Test} {R : PR034V9.Restrictions},
+  PR034V9.CF n P →
+    0 < n →
+      ∀ (c : Int) (head : Nat → List α) (tick : α),
+        (∀ (i j : Nat), i < n → PR034V9.Regular (PR034V9.slot j (R i))) →
+          PR034V9.CFL fun w =>
+            ∃ x, PR034V9.Period n x ∧ PR034V9.Meets n R x ∧ (P fun i => c + x i) ∧ w = PR034V9.render n head tick x
+'PR034V9.CF.render' depends on axioms: [propext, Classical.choice, Quot.sound]
+@PR034V9.CF.signed : ∀ {n : Nat} {P : PR034V9.Test}, PR034V9.CF n P → 0 < n → PR034V9.CFL (PR034V9.signedLanguage n P)
+'PR034V9.CF.signed' depends on axioms: [propext, Classical.choice, Quot.sound]
+@PR034V9.signed : ∀ {n : Nat} {T : PR034V9.Labels},
+  PR034V9.Primes T →
+    0 < n → (∀ (p : Nat), p ∈ T → p ∣ n) → PR034V9.CFL (PR034V9.signedLanguage n (PR034V9.Qualifies T n))
+'PR034V9.signed' depends on axioms: [propext, Classical.choice, Quot.sound]
+@PR034V9.Period.failed : ∀ {α : Type} {n : Nat} {f : Nat → α},
+  PR034V9.Period n f →
+    0 < n →
+      ∀ (k : Nat), ¬PR034V9.Period k f ↔ ∃ i, i < n ∧ (PR034V9.sample n f)[i]? ≠ (PR034V9.sample n f)[(i + k) % n]?
+'PR034V9.Period.failed' depends on axioms: [propext, Classical.choice, Quot.sound]
+@PR034V9.sample_mul : ∀ {α : Type} {d : Nat} {f : Nat → α},
+  PR034V9.Period d f → ∀ (k : Nat), PR034V9.sample (d * k) f = PR034V9.power (PR034V9.sample d f) k
+'PR034V9.sample_mul' depends on axioms: [propext, Quot.sound]
+@PR034V9.period_of_power : ∀ {α : Type} {n k : Nat} {f : Nat → α} [Inhabited α] {xs : List α},
+  0 < n → PR034V9.Period n f → PR034V9.sample n f = PR034V9.power xs k → n = xs.length * k ∧ PR034V9.Period xs.length f
+'PR034V9.period_of_power' depends on axioms: [propext, Quot.sound]
+@PR034V9.onLists_iff : ∀ {n : Nat} (R : Int → Prop) (T : PR034V9.Labels),
+  0 < n → ∀ (w : List PR034V9.Symbol), PR034V9.signedLanguage n (PR034V9.required R T n) w ↔ PR034V9.onLists R T n w
+'PR034V9.onLists_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+@PR034V9.signed_lists : ∀ {n : Nat} {T : PR034V9.Labels},
+  PR034V9.Primes T → 0 < n → (∀ (p : Nat), p ∈ T → p ∣ n) → PR034V9.CFL (PR034V9.onLists (fun x => 0 < x) T n)
+'PR034V9.signed_lists' depends on axioms: [propext, Classical.choice, Quot.sound]
+@PR034V9.signed_negative : ∀ {n : Nat} {T : PR034V9.Labels},
+  PR034V9.Primes T → 0 < n → (∀ (p : Nat), p ∈ T → p ∣ n) → PR034V9.CFL (PR034V9.onLists (fun x => x < 0) T n)
+'PR034V9.signed_negative' depends on axioms: [propext, Classical.choice, Quot.sound]
+@PR034V9.signed_nonzero : ∀ {n : Nat} {T : PR034V9.Labels},
+  PR034V9.Primes T → 0 < n → (∀ (p : Nat), p ∈ T → p ∣ n) → PR034V9.CFL (PR034V9.onLists (fun x => x ≠ 0) T n)
+'PR034V9.signed_nonzero' depends on axioms: [propext, Classical.choice, Quot.sound]
+@PR034V9.runs_root : ∀ {α : Type} {A B : α} {k : Nat} {xs : List Nat} {u : List α},
+  xs ≠ [] → PR034V9.runs A B xs = PR034V9.power u k → ∃ ys, u = PR034V9.runs A B ys
+'PR034V9.runs_root' depends on axioms: [propext, Quot.sound]
+@PR034V9.runs_power : ∀ {α : Type} (A B : α) (xs : List Nat) (k : Nat),
+  PR034V9.runs A B (PR034V9.power xs k) = PR034V9.power (PR034V9.runs A B xs) k
+'PR034V9.runs_power' depends on axioms: [propext]
+@PR034V9.runs_injective : ∀ {α : Type} {A B : α} {xs ys : List Nat},
+  A ≠ B → PR034V9.runs A B xs = PR034V9.runs A B ys → xs = ys
+'PR034V9.runs_injective' depends on axioms: [propext]
+@PR034V9.prime_factor : ∀ {k : Nat}, 2 ≤ k → ∃ p, PR034V9.Prime p ∧ p ∣ k
+'PR034V9.prime_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+@PR034V9.repetition_shift : ∀ {n k : Nat} {f : Nat → Nat},
+  0 < n →
+    PR034V9.Period n f →
+      ∀ {xs : List Nat},
+        PR034V9.sample n f = PR034V9.power xs k → 2 ≤ k → ∃ p, p ∈ PR034V9.directions n ∧ PR034V9.Period (n / p) f
+'PR034V9.repetition_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+@PR034V9.shift_power : ∀ {α : Type} {n p : Nat} {f : Nat → Nat} (A B : α),
+  0 < n →
+    p ∈ PR034V9.directions n →
+      PR034V9.Period (n / p) f →
+        PR034V9.runs A B (PR034V9.sample n f) = PR034V9.power (PR034V9.runs A B (PR034V9.sample (n / p) f)) p
+'PR034V9.shift_power' depends on axioms: [propext, Classical.choice, Quot.sound]
+@PR034V9.primitive_iff : ∀ {α : Type} {A B : α} {n : Nat} {f : Nat → Nat},
+  A ≠ B →
+    0 < n →
+      PR034V9.Period n f →
+        (PR034V9.Primitive (PR034V9.runs A B (PR034V9.sample n f)) ↔
+          ∀ (p : Nat), p ∈ PR034V9.directions n → ¬PR034V9.Period (n / p) f)
+'PR034V9.primitive_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+@PR034V9.count_test : ∀ {α : Type} {A B : α} {n : Nat} {f : Nat → Nat},
+  A ≠ B →
+    0 < n →
+      PR034V9.Period n f →
+        ((PR034V9.Qualifies (PR034V9.directions n) n fun i => 1 + PR034V9.counts f i) ↔
+          PR034V9.Primitive (PR034V9.runs A B (PR034V9.sample n f)))
+'PR034V9.count_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+@PR034V9.fixed_count : ∀ {α : Type} {A B : α} {n : Nat}, A ≠ B → 0 < n → PR034V9.CFL (PR034V9.Q A B n)
+'PR034V9.fixed_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+@PR034V9.fixed_explicit : ∀ {α : Type} {A B : α} {n : Nat},
+  A ≠ B →
+    0 < n →
+      ∃ G,
+        ∀ (w : List α),
+          G.language w ↔
+            (w ≠ [] ∧ ∀ (u : List α) (k : Nat), 2 ≤ k → w ≠ (List.replicate k u).flatten) ∧
+              ∃ xs, xs.length = n ∧ w = List.flatMap (fun x => A :: List.replicate x B) xs
+'PR034V9.fixed_explicit' depends on axioms: [propext, Classical.choice, Quot.sound]
+@PR034V9.Grammar.listed : ∀ {α : Type} (G : PR034V9.Grammar α), ∃ R, G.Presents R
+'PR034V9.Grammar.listed' depends on axioms: [propext, Classical.choice, Quot.sound]
+@PR034V9.Grammar.generate : ∀ {α : Type} {G : PR034V9.Grammar α} {R : List (PR034V9.Production G.NT α)} {w : List α},
+  G.Presents R → G.language w → PR034V9.Leftmost R [Sum.inl none] w
+'PR034V9.Grammar.generate' depends on axioms: [propext]
+@PR034V9.Grammar.parse_path : ∀ {α : Type} {G : PR034V9.Grammar α} {R : List (PR034V9.Production G.NT α)}
+  {s : List G.Atom} {w : List α}, G.Presents R → PR034V9.Leftmost R s w → PR034V9.Subst G.piece s w
+'PR034V9.Grammar.parse_path' depends on axioms: [propext]
+@PR034V9.Grammar.leftmost_iff : ∀ {α : Type} {G : PR034V9.Grammar α} {R : List (PR034V9.Production G.NT α)},
+  G.Presents R → ∀ (w : List α), PR034V9.Leftmost R [Sum.inl none] w ↔ G.language w
+'PR034V9.Grammar.leftmost_iff' depends on axioms: [propext]
+@PR034V9.CFL.present : ∀ {α : Type} {L : PR034V9.Lang α},
+  PR034V9.CFL L →
+    ∃ M x S R,
+      (∀ (r : PR034V9.Production M α), r ∈ R → r.snd.length ≤ 2) ∧
+        ∀ (w : List α), PR034V9.Leftmost R [Sum.inl S] w ↔ L w
+'PR034V9.CFL.present' depends on axioms: [propext, Classical.choice, Quot.sound]
+@PR034V9.unary_injective : ∀ {xs ys : List Int}, List.flatMap PR034V9.unary xs = List.flatMap PR034V9.unary ys → xs = ys
+'PR034V9.unary_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+PR034V9.unary_test : ∀ (R : Int → Prop) (T : PR034V9.Labels) (n : Nat) (xs : List Int),
+  PR034V9.onLists R T n (List.flatMap PR034V9.unary xs) ↔
+    xs.length = n ∧ R xs.sum ∧ ∀ (p : Nat), p ∈ T → ∃ i, i < n ∧ xs[i]? ≠ xs[(i + n / p) % n]?
+'PR034V9.unary_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+@PR034V9.signed_grammar : ∀ {n : Nat} {T : PR034V9.Labels},
+  PR034V9.Primes T →
+    0 < n →
+      (∀ (p : Nat), p ∈ T → p ∣ n) →
+        ∃ M x S R,
+          (∀ (r : PR034V9.Production M PR034V9.Symbol), r ∈ R → r.snd.length ≤ 2) ∧
+            ∀ (w : List PR034V9.Symbol),
+              PR034V9.Leftmost R [Sum.inl S] w ↔
+                ∃ zs,
+                  zs.length = n ∧
+                    0 < zs.sum ∧
+                      (∀ (p : Nat), p ∈ T → ∃ i, i < n ∧ zs[i]? ≠ zs[(i + n / p) % n]?) ∧
+                        w = List.flatMap PR034V9.unary zs
+'PR034V9.signed_grammar' depends on axioms: [propext, Classical.choice, Quot.sound]
+@PR034V9.fixed_grammar : ∀ {α : Type} {A B : α} {n : Nat},
+  A ≠ B →
+    0 < n →
+      ∃ M x S R,
+        (∀ (r : PR034V9.Production M α), r ∈ R → r.snd.length ≤ 2) ∧
+          ∀ (w : List α),
+            PR034V9.Leftmost R [Sum.inl S] w ↔
+              (w ≠ [] ∧ ∀ (u : List α) (k : Nat), 2 ≤ k → w ≠ (List.replicate k u).flatten) ∧
+                ∃ xs, xs.length = n ∧ w = List.flatMap (fun x => A :: List.replicate x B) xs
+'PR034V9.fixed_grammar' depends on axioms: [propext, Classical.choice, Quot.sound]
+@PR034V9.Consumer.split_blocks : ∀ {α : Type} {A B : α} {vs : List (List α)},
+  (∀ (v : List α), v ∈ vs → ∃ k, v = A :: List.replicate k B) →
+    ∃ ys, ys.length = vs.length ∧ vs.flatten = PR034V9.runs A B ys
+'PR034V9.Consumer.split_blocks' depends on axioms: [propext]
+@PR034V9.Consumer.blocked : ∀ {α : Type} {A B : α} {n : Nat} {w : List α},
+  PR034V9.Form A B n w ↔ PR034V9.Consumer.blocks A B n w
+'PR034V9.Consumer.blocked' depends on axioms: [propext, Quot.sound]
+@PR034V9.Consumer.exact_fixed : ∀ {α : Type} {A B : α} {n : Nat},
+  A ≠ B →
+    0 < n →
+      ∃ M states S rs,
+        (∀ (i : M), i ∈ states) ∧
+          (∀ (r : M × List (M ⊕ α)), r ∈ rs → r.snd.length ≤ 2) ∧
+            ∀ (v : List α),
+              PR034V9.Leftmost rs [Sum.inl S] v ↔
+                PR034V9.Consumer.blocks A B n v ∧ v ≠ [] ∧ ¬∃ u e, 1 < e ∧ (List.replicate e u).flatten = v
+'PR034V9.Consumer.exact_fixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+@PR034V9.Consumer.exact_signed : ∀ {n : Nat} {T : PR034V9.Labels},
+  PR034V9.Primes T →
+    ∀ (pos : 0 < n),
+      (∀ (p : Nat), p ∈ T → p ∣ n) →
+        ∃ M x s rs,
+          ∀ (xs : List Int) (h : xs.length = n),
+            PR034V9.Leftmost rs [Sum.inl s] (List.flatMap PR034V9.unary xs) ↔
+              0 < xs.sum ∧ ∀ (p : Nat), p ∈ T → ∃ i, xs[↑i] ≠ xs[(↑i + n / p) % n]
+'PR034V9.Consumer.exact_signed' depends on axioms: [propext, Classical.choice, Quot.sound]
+@PR034V9.Consumer.one_marker : ∀ {α : Type} {A B : α}, A ≠ B → ∀ (k : Nat), PR034V9.Q A B 1 (A :: List.replicate k B)
+'PR034V9.Consumer.one_marker' depends on axioms: [propext, Classical.choice, Quot.sound]
+@PR034V9.Consumer.markers_only : ∀ {α : Type} {n : Nat} (A B : α), 2 ≤ n → ¬PR034V9.Q A B n (List.replicate n A)
+'PR034V9.Consumer.markers_only' depends on axioms: [propext]
+PR034V9.Consumer.composite_accept : PR034V9.Q false true 4 [false, false, false, false, true]
+'PR034V9.Consumer.composite_accept' depends on axioms: [propext, Classical.choice, Quot.sound]
+PR034V9.Consumer.square_reject : ¬PR034V9.Q false true 4 [false, false, true, false, false, true]
+'PR034V9.Consumer.square_reject' does not depend on any axioms
+PR034V9.Consumer.mixed_signs : PR034V9.onLists (fun x => 0 < x) [2, 3] 6
+  (List.flatMap PR034V9.unary [-2, 1, -1, 0, 4, 0])
+'PR034V9.Consumer.mixed_signs' depends on axioms: [propext, Classical.choice, Quot.sound]
+PR034V9.Consumer.strict_zero : ¬PR034V9.onLists (fun x => 0 < x) [] 2 (List.flatMap PR034V9.unary [-1, 1])
+'PR034V9.Consumer.strict_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+PR034V9.Consumer.proper_subset : PR034V9.onLists (fun x => 0 < x) [] 4 (List.flatMap PR034V9.unary [-1, 2, -1, 2]) ∧
+  ¬PR034V9.onLists (fun x => 0 < x) [2] 4 (List.flatMap PR034V9.unary [-1, 2, -1, 2])
+'PR034V9.Consumer.proper_subset' depends on axioms: [propext, Classical.choice, Quot.sound]
++ lake env lean --trust=0 -DwarningAsError=true --run Replay.lean
+Found 1275 theorem declarations across 95 project modules.
+Found permitted axiom propext
+Found permitted axiom Quot.sound
+Found permitted axiom Classical.choice
+Rechecking 4416 declarations including dependencies.
+Replayed 4414 entries in 158 checked module batches.
+Kernel replay passed for PR034V9.Primes.size_dvd.
+Kernel replay passed for PR034V9.step_coprime.
+Kernel replay passed for PR034V9.step_scale.
+Kernel replay passed for PR034V9.total_box.
+Kernel replay passed for PR034V9.dot_box.
+Kernel replay passed for PR034V9.tri_rows.
+Kernel replay passed for PR034V9.tri_mix3.
+Kernel replay passed for PR034V9.tri_mix5.
+Kernel replay passed for PR034V9.tri_mix7.
+Kernel replay passed for PR034V9.pent_rows.
+Kernel replay passed for PR034V9.pent_mix2.
+Kernel replay passed for PR034V9.pent_mix5.
+Kernel replay passed for PR034V9.oddPent_rows.
+Kernel replay passed for PR034V9.oddPent_mix3.
+Kernel replay passed for PR034V9.oddPent_mix5.
+Kernel replay passed for PR034V9.oddPent_mix7.
+Kernel replay passed for PR034V9.seven_rows.
+Kernel replay passed for PR034V9.seven_mix2.
+Kernel replay passed for PR034V9.seven_mix3.
+Kernel replay passed for PR034V9.seven_tail.
+Kernel replay passed for PR034V9.Mix.stretch.
+Kernel replay passed for PR034V9.Rows.stretch.
+Kernel replay passed for PR034V9.seed_indices.
+Kernel replay passed for PR034V9.Rows.lift.
+Kernel replay passed for PR034V9.tensor_bound.
+Kernel replay passed for PR034V9.tensor_budget.
+Kernel replay passed for PR034V9.lower_limit.
+Kernel replay passed for PR034V9.peak_budget.
+Kernel replay passed for PR034V9.weight_head.
+Kernel replay passed for PR034V9.weight_lemma.
+Kernel replay passed for PR034V9.inactive_discard.
+Kernel replay passed for PR034V9.choose_projection.
+Kernel replay passed for PR034V9.isolate.
+Kernel replay passed for PR034V9.Exposed.separate.
+Kernel replay passed for PR034V9.orient.
+Kernel replay passed for PR034V9.permutation_lemma.
+Kernel replay passed for PR034V9.factor_balanced.
+Kernel replay passed for PR034V9.tensor_weights.
+Kernel replay passed for PR034V9.Projection.positive.
+Kernel replay passed for PR034V9.choose_plain.
+Kernel replay passed for PR034V9.choose_peak.
+Kernel replay passed for PR034V9.diagonal.
+Kernel replay passed for PR034V9.read_tab.
+Kernel replay passed for PR034V9.tab_active_iff.
+Kernel replay passed for PR034V9.inactive_equal.
+Kernel replay passed for PR034V9.shift_read.
+Kernel replay passed for PR034V9.detects_variation.
+Kernel replay passed for PR034V9.stride_sum.
+Kernel replay passed for PR034V9.orbit_sum.
+Kernel replay passed for PR034V9.choose_single.
+Kernel replay passed for PR034V9.choose_multi.
+Kernel replay passed for PR034V9.OnePer.fit.
+Kernel replay passed for PR034V9.mark_avoid.
+Kernel replay passed for PR034V9.mark_peak.
+Kernel replay passed for PR034V9.Plan.cap_total.
+Kernel replay passed for PR034V9.Plan.gate_sound.
+Kernel replay passed for PR034V9.Plan.ready_sign.
+Kernel replay passed for PR034V9.Plan.single.
+Kernel replay passed for PR034V9.Plan.multi.
+Kernel replay passed for PR034V9.detecting_cut.
+Kernel replay passed for PR034V9.Covers.reduce.
+Kernel replay passed for PR034V9.Family.largest.
+Kernel replay passed for PR034V9.Family.initial.
+Kernel replay passed for PR034V9.lift_missing.
+Kernel replay passed for PR034V9.Family.coarsen.
+Kernel replay passed for PR034V9.Private.parent.
+Kernel replay passed for PR034V9.lifted_focus.
+Kernel replay passed for PR034V9.prune.
+Kernel replay passed for PR034V9.fit_probe.
+Kernel replay passed for PR034V9.Stage.extend.
+Kernel replay passed for PR034V9.Stage.reach.
+Kernel replay passed for PR034V9.Stage.route_exists.
+Kernel replay passed for PR034V9.Stage.earlier_sound.
+Kernel replay passed for PR034V9.mixed.
+Kernel replay passed for PR034V9.mixed_zero.
+Kernel replay passed for PR034V9.retain_open.
+Kernel replay passed for PR034V9.Ordered.partition.
+Kernel replay passed for PR034V9.Family.retains.
+Kernel replay passed for PR034V9.Private.disjoint.
+Kernel replay passed for PR034V9.pack_at.
+Kernel replay passed for PR034V9.pack_sum.
+Kernel replay passed for PR034V9.pack_period.
+Kernel replay passed for PR034V9.portion_period.
+Kernel replay passed for PR034V9.Plan.out_sum.
+Kernel replay passed for PR034V9.Plan.out_period.
+Kernel replay passed for PR034V9.Plan.valid_length.
+Kernel replay passed for PR034V9.Plan.valid_shift.
+Kernel replay passed for PR034V9.Plan.out_reflect.
+Kernel replay passed for PR034V9.Plan.transfer_sound.
+Kernel replay passed for PR034V9.Plan.transfer_cover.
+Kernel replay passed for PR034V9.Stage.Route.out_yes.
+Kernel replay passed for PR034V9.Branch.cover.
+Kernel replay passed for PR034V9.Branch.sound.
+Kernel replay passed for PR034V9.Branch.branch_iff.
+Kernel replay passed for PR034V9.Branch.determine.
+Kernel replay passed for PR034V9.Branch.finite.
+Kernel replay passed for PR034V9.Certificate.finite.
+Kernel replay passed for PR034V9.Certificate.complete.
+Kernel replay passed for PR034V9.Certificate.sound.
+Kernel replay passed for PR034V9.Certificate.depth_le.
+Kernel replay passed for PR034V9.finite_test.
+Kernel replay passed for PR034V9.Refinement.equation.
+Kernel replay passed for PR034V9.Branch.Level.raw_eq.
+Kernel replay passed for PR034V9.Branch.Level.from_raw.
+Kernel replay passed for PR034V9.Branch.Level.merge_eq.
+Kernel replay passed for PR034V9.Branch.Level.descend.
+Kernel replay passed for PR034V9.Branch.Level.observed.
+Kernel replay passed for PR034V9.Branch.Level.signal_eq.
+Kernel replay passed for PR034V9.Branch.transfer_tests.
+Kernel replay passed for PR034V9.Branch.finite_records.
+Kernel replay passed for PR034V9.Branch.via_record.
+Kernel replay passed for PR034V9.Branch.scaled.
+Kernel replay passed for PR034V9.Branch.levels_available.
+Kernel replay passed for PR034V9.Branch.implement.
+Kernel replay passed for PR034V9.Certificate.implement.
+Kernel replay passed for PR034V9.signed_of_laws.
+Kernel replay passed for PR034V9.macros.
+Kernel replay passed for PR034V9.CFL.union.
+Kernel replay passed for PR034V9.CFL.join.
+Kernel replay passed for PR034V9.CFL.many.
+Kernel replay passed for PR034V9.CFL.transduce.
+Kernel replay passed for PR034V9.CFL.subst.
+Kernel replay passed for PR034V9.CFL.hom.
+Kernel replay passed for PR034V9.CFL.inverse.
+Kernel replay passed for PR034V9.CFL.filter.
+Kernel replay passed for PR034V9.CFL.cyclic.
+Kernel replay passed for PR034V9.Regular.join.
+Kernel replay passed for PR034V9.Regular.repeats.
+Kernel replay passed for PR034V9.first_unit.
+Kernel replay passed for PR034V9.first_return.
+Kernel replay passed for PR034V9.Balance.sound.
+Kernel replay passed for PR034V9.Balance.complete.
+Kernel replay passed for PR034V9.balanced_cfl.
+Kernel replay passed for PR034V9.Grow.charges.
+Kernel replay passed for PR034V9.Grow.mono.
+Kernel replay passed for PR034V9.Grow.split.
+Kernel replay passed for PR034V9.CFL.grow.
+Kernel replay passed for PR034V9.enc_value.
+Kernel replay passed for PR034V9.enc_unique.
+Kernel replay passed for PR034V9.Regular.sign.
+Kernel replay passed for PR034V9.Regular.format.
+Kernel replay passed for PR034V9.enc_spin.
+Kernel replay passed for PR034V9.Grouping.owner_eq.
+Kernel replay passed for PR034V9.Grouping.expanded.
+Kernel replay passed for PR034V9.Grouping.grow_tape.
+Kernel replay passed for PR034V9.Grouping.grow_iff.
+Kernel replay passed for PR034V9.CF.congr.
+Kernel replay passed for PR034V9.CF.positive.
+Kernel replay passed for PR034V9.CF.union.
+Kernel replay passed for PR034V9.CF.restrict.
+Kernel replay passed for PR034V9.CF.rotate.
+Kernel replay passed for PR034V9.CF.pull.
+Kernel replay passed for PR034V9.grammar_laws.
+Kernel replay passed for PR034V9.signed_slots.
+Kernel replay passed for PR034V9.Frame.recover.
+Kernel replay passed for PR034V9.Frame.applied.
+Kernel replay passed for PR034V9.Frame.read_all.
+Kernel replay passed for PR034V9.CF.render.
+Kernel replay passed for PR034V9.CF.signed.
+Kernel replay passed for PR034V9.signed.
+Kernel replay passed for PR034V9.Period.failed.
+Kernel replay passed for PR034V9.sample_mul.
+Kernel replay passed for PR034V9.period_of_power.
+Kernel replay passed for PR034V9.onLists_iff.
+Kernel replay passed for PR034V9.signed_lists.
+Kernel replay passed for PR034V9.signed_negative.
+Kernel replay passed for PR034V9.signed_nonzero.
+Kernel replay passed for PR034V9.runs_root.
+Kernel replay passed for PR034V9.runs_power.
+Kernel replay passed for PR034V9.runs_injective.
+Kernel replay passed for PR034V9.prime_factor.
+Kernel replay passed for PR034V9.repetition_shift.
+Kernel replay passed for PR034V9.shift_power.
+Kernel replay passed for PR034V9.primitive_iff.
+Kernel replay passed for PR034V9.count_test.
+Kernel replay passed for PR034V9.fixed_count.
+Kernel replay passed for PR034V9.fixed_explicit.
+Kernel replay passed for PR034V9.Grammar.listed.
+Kernel replay passed for PR034V9.Grammar.generate.
+Kernel replay passed for PR034V9.Grammar.parse_path.
+Kernel replay passed for PR034V9.Grammar.leftmost_iff.
+Kernel replay passed for PR034V9.CFL.present.
+Kernel replay passed for PR034V9.unary_injective.
+Kernel replay passed for PR034V9.unary_test.
+Kernel replay passed for PR034V9.signed_grammar.
+Kernel replay passed for PR034V9.fixed_grammar.
+Kernel replay passed for PR034V9.Consumer.split_blocks.
+Kernel replay passed for PR034V9.Consumer.blocked.
+Kernel replay passed for PR034V9.Consumer.exact_fixed.
+Kernel replay passed for PR034V9.Consumer.exact_signed.
+Kernel replay passed for PR034V9.Consumer.one_marker.
+Kernel replay passed for PR034V9.Consumer.markers_only.
+Kernel replay passed for PR034V9.Consumer.composite_accept.
+Kernel replay passed for PR034V9.Consumer.square_reject.
+Kernel replay passed for PR034V9.Consumer.mixed_signs.
+Kernel replay passed for PR034V9.Consumer.strict_zero.
+Kernel replay passed for PR034V9.Consumer.proper_subset.
+Build, 197 axiom checks, replay and final hashes passed in 231.4s.

@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="649.7" height="202.5" viewBox="0 0 481.28 150">
+<polygon stroke="#B3C9C9" stroke-width="0" fill="#F3F8F9" points="0.000,0.000 481.276,0.000 481.276,150.000 0.000,150.000"/>
+<text x="16" y="19" text-anchor="start" font-size="10.5" font-weight="700" font-family="Calibri, sans-serif" fill="#00685E">THREE TRANSLATES   /   EXAMPLE IN SECTION 17</text>
+<text x="147.93963254593177" y="36" text-anchor="middle" font-size="10.1" font-weight="700" font-family="Calibri, sans-serif" fill="#102F47">Block 0</text>
+<polygon stroke="#DBEBEA" stroke-width="0" fill="#DBEBEA" points="120.000,41.000 175.879,41.000 175.879,117.000 120.000,117.000"/>
+<text x="205.8188976377953" y="36" text-anchor="middle" font-size="10.1" font-weight="700" font-family="Calibri, sans-serif" fill="#102F47">Block 1</text>
+<polygon stroke="#F9E3D0" stroke-width="0" fill="#F9E3D0" points="177.879,41.000 233.759,41.000 233.759,117.000 177.879,117.000"/>
+<text x="263.6981627296588" y="36" text-anchor="middle" font-size="10.1" font-weight="700" font-family="Calibri, sans-serif" fill="#102F47">Block 2</text>
+<polygon stroke="#DBEBEA" stroke-width="0" fill="#DBEBEA" points="235.759,41.000 291.638,41.000 291.638,117.000 235.759,117.000"/>
+<text x="321.57742782152235" y="36" text-anchor="middle" font-size="10.1" font-weight="700" font-family="Calibri, sans-serif" fill="#102F47">Block 3</text>
+<polygon stroke="#DBEBEA" stroke-width="0" fill="#DBEBEA" points="293.638,41.000 349.517,41.000 349.517,117.000 293.638,117.000"/>
+<text x="379.45669291338584" y="36" text-anchor="middle" font-size="10.1" font-weight="700" font-family="Calibri, sans-serif" fill="#102F47">Block 4</text>
+<polygon stroke="#F9E3D0" stroke-width="0" fill="#F9E3D0" points="351.517,41.000 407.396,41.000 407.396,117.000 351.517,117.000"/>
+<text x="437.3359580052494" y="36" text-anchor="middle" font-size="10.1" font-weight="700" font-family="Calibri, sans-serif" fill="#102F47">Block 5</text>
+<polygon stroke="#DBEBEA" stroke-width="0" fill="#DBEBEA" points="409.396,41.000 465.276,41.000 465.276,117.000 409.396,117.000"/>
+<text x="15" y="58" text-anchor="start" font-size="11.7" font-weight="400" font-family="Calibri, sans-serif" fill="#102F47">Original pair</text>
+<polygon stroke="#00685E" stroke-width="0" fill="#00685E" points="128.688,54.000 128.391,55.492 127.546,56.758 126.280,57.603 124.788,57.900 123.295,57.603 122.030,56.758 121.185,55.492 120.888,54.000 121.185,52.508 122.030,51.242 123.295,50.397 124.788,50.100 126.280,50.397 127.546,51.242 128.391,52.508"/>
+<polygon stroke="#9C4B13" stroke-width="0" fill="#9C4B13" points="198.143,54.000 197.846,55.492 197.001,56.758 195.736,57.603 194.243,57.900 192.751,57.603 191.485,56.758 190.640,55.492 190.343,54.000 190.640,52.508 191.485,51.242 192.751,50.397 194.243,50.100 195.736,50.397 197.001,51.242 197.846,52.508"/>
+<text x="15" y="83" text-anchor="start" font-size="11.7" font-weight="700" font-family="Calibri, sans-serif" fill="#00685E">Shift by 20</text>
+<polygon stroke="#00685E" stroke-width="0" fill="#00685E" points="244.446,79.000 244.150,80.492 243.304,81.758 242.039,82.603 240.546,82.900 239.054,82.603 237.789,81.758 236.943,80.492 236.646,79.000 236.943,77.508 237.789,76.242 239.054,75.397 240.546,75.100 242.039,75.397 243.304,76.242 244.150,77.508"/>
+<polygon stroke="#00685E" stroke-width="0" fill="#00685E" points="313.902,79.000 313.605,80.492 312.759,81.758 311.494,82.603 310.002,82.900 308.509,82.603 307.244,81.758 306.398,80.492 306.102,79.000 306.398,77.508 307.244,76.242 308.509,75.397 310.002,75.100 311.494,75.397 312.759,76.242 313.605,77.508"/>
+<text x="15" y="108" text-anchor="start" font-size="11.7" font-weight="400" font-family="Calibri, sans-serif" fill="#102F47">Shift by 40</text>
+<polygon stroke="#9C4B13" stroke-width="0" fill="#9C4B13" points="360.205,104.000 359.908,105.492 359.063,106.758 357.797,107.603 356.305,107.900 354.813,107.603 353.547,106.758 352.702,105.492 352.405,104.000 352.702,102.508 353.547,101.242 354.813,100.397 356.305,100.100 357.797,100.397 359.063,101.242 359.908,102.508"/>
+<polygon stroke="#00685E" stroke-width="0" fill="#00685E" points="429.660,104.000 429.363,105.492 428.518,106.758 427.253,107.603 425.760,107.900 424.268,107.603 423.002,106.758 422.157,105.492 421.860,104.000 422.157,102.508 423.002,101.242 424.268,100.397 425.760,100.100 427.253,100.397 428.518,101.242 429.363,102.508"/>
+<text x="15" y="137" text-anchor="start" font-size="11.3" font-weight="400" font-family="Calibri, sans-serif" fill="#465F73">Each dot marks a small block. Only the middle pair avoids both open blocks in orange.</text>
+</svg>

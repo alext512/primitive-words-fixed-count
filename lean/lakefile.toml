@@ -1,0 +1,6 @@
+name = "pr034v9"
+version = "1.0.0"
+defaultTargets = ["PR034V9"]
+
+[[lean_lib]]
+name = "PR034V9"
