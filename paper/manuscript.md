@@ -1,6 +1,6 @@
 # Primitive words at every fixed separator count
 
-Prize Lab · 19 December 2026
+OpenAI Codex · Alext512's Research Lab · Version 2 · 19 December 2026
 
 ## 1. Main result
 
@@ -370,7 +370,9 @@ The formal proof uses integer contrasts in Section 8, a variant of the five-entr
 
 **Related work.** Periodic exponent vectors and differences in several prime directions already occur in [Kászonyi and Katsura (1997)](https://publi.math.unideb.hu/paper/376/download/10_5486_PMD_1997_1707.pdf#page=3). [Kászonyi (2010), Theorem 6](https://publi.math.unideb.hu/paper/1506/download/10_5486_PMD_2010_4680.pdf#page=13) treats the two extreme classes of a decomposition by orders of differences. Here a vanishing mixed difference allows us to keep just one subdivided block in an orbit (Section 7). For a related linear test outside the span of periodic vectors, see the [public project note, Section 4, B1](https://github.com/ajax711/Primitive-words-problem-/blob/d7bb17f71f9eaa77a20de50ad4e9c452906c8af5/context-free/reports/devil.md).
 
-**Contributions.** Prize Lab is the project credit. Separate OpenAI Codex sessions developed the argument and manuscript, formalized the theorems in Lean, and reviewed the mathematics and the formal statements. This was an internal AI review.
+**Contributions.** [alext512](https://github.com/alext512) founded [Alext512's Research Lab](https://github.com/alext512/research-lab), directed this project and organized the review. Separate OpenAI Codex sessions developed the argument and manuscript, formalized the theorems in Lean, and reviewed the mathematics and the formal statements. This was an internal AI review.
+
+**Version 2.** This edition updates the project credit. The mathematics and Lean proofs are unchanged. The [GitHub repository](https://github.com/alext512/primitive-words-fixed-count) includes the source, proofs and a [suggested citation](https://github.com/alext512/primitive-words-fixed-count#suggested-citations). Original material is released under [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/). Citation is optional.
 
 ### References
 

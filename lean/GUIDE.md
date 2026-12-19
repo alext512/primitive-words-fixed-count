@@ -1,6 +1,6 @@
 # From the two languages to the finite choices
 
-Prize Lab · Lean 4.24.0
+Alext512's Research Lab · Lean 4.24.0
 
 This guide follows the [paper](../paper/manuscript.md) by section. The namespace is `PR034V9`. The root [PR034V9.lean](PR034V9.lean) imports the complete proof.
 

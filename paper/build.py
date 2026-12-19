@@ -33,9 +33,9 @@ rule='#B3C9C9'
 fout=here/'primitive-words-fixed-count.pdf'
 os.environ['SOURCE_DATE_EPOCH']='1797638400'
 cv=canvas.Canvas(str(fout),pagesize=A4,invariant=1,pageCompression=1)
-cv.setCreator('Prize Lab | OpenAI Codex | ReportLab')
+cv.setCreator("Alext512's Research Lab | OpenAI Codex | ReportLab")
 cv.setTitle(source.splitlines()[0][2:])
-cv.setAuthor('Prize Lab')
+cv.setAuthor('OpenAI Codex')
 cv.setSubject('Context-free grammars for primitive words and signed cyclic lists')
 cv.setKeywords('primitive words, context-free languages, fixed counts, Lean 4')
 
@@ -260,7 +260,8 @@ def renderpage(n,part,sz,lead,sep,draw):
     if draw:
         cv.bookmarkPage('s'+str(n))
         cv.addOutlineEntry(head,'s'+str(n))
-        write(l,H-39,'PRIZE LAB   /   FORMAL LANGUAGES','SB',9,green,sp=1.22)
+        end=write(l,H-39,"ALEXT512'S RESEARCH LAB   /   FORMAL LANGUAGES",'SB',9,green,sp=1.05)
+        assert end < r-118
         write(r,H-39,'19 DECEMBER 2026','Sans',9,muted,'right',sp=.55)
         line(l,H-50,r,rule,.65)
         line(l,52,r,rule,.65)
@@ -335,7 +336,8 @@ for n,part in enumerate(pages,1):
 cv.save()
 doc=PdfReader(fout)
 assert len(doc.pages)==len(pages)==18
-assert doc.metadata.author=='Prize Lab'
+assert doc.metadata.author=='OpenAI Codex'
+assert doc.metadata.creator.startswith("Alext512's Research Lab")
 actual={ann.get_object()['/A']['/URI'] for page in doc.pages for ann in page.get('/Annots',[])}
 assert actual==set(re.findall(r'\]\((https?://[^)]+)\)',source))
 assert len(doc.outline)==18
